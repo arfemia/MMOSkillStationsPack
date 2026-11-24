@@ -45,9 +45,10 @@
     ],
     "Claim": [
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 7500,
+          "Price": "Achievement",
+          "MaxLevel": 45,
           "Picks": 3
         }
       }

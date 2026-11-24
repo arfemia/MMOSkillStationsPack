@@ -95,10 +95,10 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 6000
+          "Track": "Enchanting",
+          "Price": "Weekly"
         }
       },
       {

@@ -33,9 +33,10 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 15000,
+          "Price": "Achievement_Huge",
+          "MaxLevel": 25,
           "Picks": 3
         }
       },

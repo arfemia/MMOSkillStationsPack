@@ -54,10 +54,12 @@ The MMO progression layered on top comes in these parts:
 
 At the Disenchanting Tables (1.1.0):
 
-- **Enchanting XP for unmaking gear**: 30 Enchanting and 15 Crafting XP per piece, scaled by the
-  piece (item level, quality, wear and stamped enhancement) from 1x for crude gear to 2x for
-  mithril and 2.5x for enhanced mithril. The first Enchanting XP source that needs no enchanting
-  mod.
+- **Enchanting XP for unmaking gear**: 150 Enchanting and 75 Crafting XP per piece, scaled by the
+  piece (item level, quality, wear and stamped enhancement) from 1x for crude gear through 2.3x
+  copper, 4.5x iron, 7x thorium and cobalt, 10x adamantite and 14x mithril to 18x for enhanced
+  mithril. Each step pays from the Enchanting level its gear belongs to (10, 25, 40, 55, 70 and 85):
+  below it the piece pays the step under it, so fine gear in a new enchanter's hands pays like crude
+  gear. The first Enchanting XP source that needs no enchanting mod.
 - **A trained enchanter works faster**: the ritual runs 34 seconds untrained here, and every
   point you spend in the Enchanting tree shortens it a little, on top of the table's own
   Disenchanting Proficiency, down to a 15-second floor (about 21 seconds with the whole tree spent,
@@ -199,7 +201,14 @@ Everything the store page says an owner can retune is plain content in the zip, 
   tables, beside the other lootables; the tables' base
   Essence of Life wage: `Disenchant_Essence.json` beside them
 - Trophy chase odds: `Server/ZiggfreedCommon/Lootables/SawmillTrophy.json`
-- XP per cycle: `Server/RpgStations/Extensions/SawmillProgression.json`
+- XP per cycle: `Server/RpgStations/Extensions/SawmillProgression.json` (30 Woodcutting and 15
+  Crafting a cycle with a starter hatchet, x1.5 to x5 for a better one from the Woodcutting level its
+  tier belongs to: Copper 10, Iron 25, Thorium to Adamantite 40, Mithril and Onyxium 65, the
+  Sawmiller's Hatchet 80)
+- What the quests, achievements, contracts and orders pay in XP: minutes of play, priced at a level
+  by a row of the XP price table (the XP Prices screen of `/zigadmin`); the station orders that come
+  round every few hours (Trim Work, Loose Threads) share this pack's own row,
+  `Server/ZiggfreedCommon/TrackPrices/MMOSkillStationsPack/Mmo_Station_Short_Order.json`
 - Marn's quests and what they pay: `Server/ZiggfreedCommon/Quests/MMOSkillTree/Stations/`.
   Standing Order's whole payout is one table, `Server/ZiggfreedCommon/Lootables/Mmo_Sawmill_Order.json`;
   Trim Work's is four, one concern each, alongside it: `Mmo_Sawmill_Trim_Pay.json`,

@@ -76,10 +76,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "WOODCUTTING",
-          "Amount": 1000
+          "Track": "Woodcutting",
+          "Price": "Quest",
+          "Level": 10
         }
       }
     ]

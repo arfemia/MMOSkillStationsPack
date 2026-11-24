@@ -95,10 +95,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 500
+          "Track": "Enchanting",
+          "Price": "Quest_Step",
+          "Level": 3
         }
       }
     ]
