@@ -242,7 +242,7 @@ Everything the store page says an owner can retune is plain content in the zip, 
 .\build.ps1 -Install:$false  # build only, no copy
 ```
 
-Produces `MMOSkillStationsPack-1.1.3.zip` (forward-slash entries plus explicit directory entries, which
+Produces `MMOSkillStationsPack-1.2.0.zip` (forward-slash entries plus explicit directory entries, which
 the bundled `.lang` files need). The script is cross-platform (`pwsh ./build.ps1` works on
 macOS/Linux). To have it also copy the zip into your Hytale `Mods/` folder, set `HYTALE_MODS_DIR`
 once to that folder (or pass `-ModsDir <path>`); without it the script just builds the zip. Start a
@@ -293,6 +293,7 @@ Stations' `rpgstations.station.<id>.name`/`.desc` convention keys directly, as t
 
 ## Requires
 
-A Hytale Update 7 server, RPG Stations 1.1.1 or newer, ZiggfreedCommon 2.4.0 or newer (the gear-set
-store, and the `Requires` condition Marn's conversation gates its lines on), and MMO Skill Tree
-1.7.1 or newer (for the skill-XP + luck bridge and the `STATION_INPUT` quests).
+A Hytale Update 7 server, RPG Stations 1.2.0 or newer (the Sawmill's and the tables' XP steps, each
+gated by a skill level), ZiggfreedCommon 3.0.0 or newer (the XP price rows the quests, orders and
+achievements pay on, and the hall reading the trainers stand by), and MMO Skill Tree 2.0.0 or newer
+(the skill-XP and luck bridge, and the Crafting and Enchanting talents the stations read).
