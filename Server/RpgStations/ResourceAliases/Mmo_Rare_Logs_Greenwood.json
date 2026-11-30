@@ -1,0 +1,5 @@
+{
+  "$Comment": "The poisoned trunk, worked as Greenwood at every station: the Sawmill takes it and saws it into Greenwood planks (and its decorative and ornate cuts), one log in, one plank out, by the game's own Greenwood recipes. Ship a file of your own to make another log millable; ship the same file name to take this back.",
+  "Match": [ "Wood_Poisoned_Trunk" ],
+  "CountsAs": [ "Wood_Greenwood_Trunk" ]
+}
