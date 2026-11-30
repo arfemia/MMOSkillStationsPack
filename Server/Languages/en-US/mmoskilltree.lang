@@ -57,6 +57,8 @@ ui.quest.tag.stations = Stations
 ui.quest.tag.disenchanting_table = Disenchanting Table
 ui.quest.tag.disenchanting_table_greater = Greater Disenchanting Table
 flair.sawmiller.name = Sawmiller's Crown
+flair.joiners_mark.name = Joiner's Mark
+flair.rune_etcher.name = Rune Etcher's Glow
 
 gearset.woodcutters_kit.title = Woodcutter's Kit
 gearset.woodcutters_kit.tier_pieces = Two pieces on: a little more from every log.

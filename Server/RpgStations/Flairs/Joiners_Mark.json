@@ -1,0 +1,18 @@
+{
+  "$Comment": "The Joiner's Mark flair: the cosmetic the Crafting talent Joiner's Mark holds while a player keeps the talent (the held unlock Server/ZiggfreedCommon/HeldUnlocks/MMOSkillTree/Mmo_Crafting_Joiners_Mark.json) and loses if they give it up. Stations names the station ids this flair dresses, lower-cased. Moments is keyed by the moment ids the Sawmill's own action spells (Rare_Find and Completion), each a PER-LEAF overlay on the base presentation: only the Particles written here change, so the Sawmill's sounds play as before. The flair id is this file's name lower-cased (joiners_mark), and its display name reads from flair.joiners_mark.name in a language file.",
+  "Stations": ["sawmill"],
+  "Moments": {
+    "Rare_Find": {
+      "Particles": [
+        { "SystemId": "Drop_Uncommon", "DurationSeconds": 1.5, "PositionOffset": { "Y": 0.8 } },
+        { "SystemId": "Block_Gem_Sparks" }
+      ]
+    },
+    "Completion": {
+      "Particles": [
+        { "SystemId": "Drop_Uncommon", "DurationSeconds": 1.5, "PositionOffset": { "Y": 0.8 } },
+        { "SystemId": "Block_Gem_Sparks" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "$Comment": "Joiner's Mark (Crafting, Joiner, at 85): while a player keeps the talent they hold the Joiner's Mark flair (Server/RpgStations/Flairs/Joiners_Mark.json), which dresses the Sawmill they work with sawdust-gold sparks; giving the talent up takes it away. Switch it off on the Held Unlocks screen (mods/ziggfreedcommon/held-unlocks.json).",
+  "Flairs": [ "joiners_mark" ],
+  "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Joiners_Mark", "Min": 1 } ] }
+}

@@ -1,0 +1,5 @@
+{
+  "$Comment": "Rune Etcher (Enchanting, Runebinder, at 85): while a player keeps the talent they hold the Rune Etcher flair (Server/RpgStations/Flairs/Rune_Etcher.json), which makes runes glow over every Disenchanting Table they work; giving the talent up takes it away. Switch it off on the Held Unlocks screen (mods/ziggfreedcommon/held-unlocks.json).",
+  "Flairs": [ "rune_etcher" ],
+  "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Rune_Etcher", "Min": 1 } ] }
+}
