@@ -4,7 +4,7 @@
   "Description": "mmoskilltree.stations.form.xp.desc",
   "Icon": "Ingredient_Crystal_Blue",
   "Section": "mmoskilltree",
-  "Order": 76,
+  "Order": 77,
   "File": "RpgStations/extensions.json",
   "Requires": {
     "Factors": [
