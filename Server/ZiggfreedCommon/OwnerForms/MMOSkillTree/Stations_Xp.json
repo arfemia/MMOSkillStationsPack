@@ -1,0 +1,32 @@
+{
+  "$Comment": "The Skill Stations Pack's Station XP screen on the owner menu (/zigadmin, MMO Skill Tree's section): one row per station action this pack gives skill XP (the Sawmill, the Disenchanting Table and the Greater Disenchanting Table), each opening what one finished cycle pays and the tool or piece ladder that multiplies it, beside the value the pack gives it. Every setting is saved straight into extensions.json in RPG Stations' data folder under that extension's id, RPG Stations' own binding of that file (its Extension screens edit the same file). A cycle's XP is one list of rows, each a skill, an equals sign and an amount (WOODCUTTING=30, CRAFTING=15), and a ladder is one list of floors, each a threshold, an equals sign and a multiple (11=1.5, 22=2). A row can be changed or left out, not added; a floor keeps the level bound the pack gave it. The Greater Disenchanting Table's row is its own entry, so changing the Disenchanting Table does not move it. Ids lists the rows by name. Every word is a key of mmoskilltree.lang. Shipped only in the Skill Stations Pack and gated on it and on MMO Skill Tree. Retune this screen (its place on the menu, a bound) in mods/ziggfreedcommon/owner-forms.json under the id Stations_Xp.",
+  "Title": "mmoskilltree.stations.form.xp.title",
+  "Description": "mmoskilltree.stations.form.xp.desc",
+  "Icon": "Ingredient_Crystal_Blue",
+  "Section": "mmoskilltree",
+  "Order": 76,
+  "File": "RpgStations/extensions.json",
+  "Requires": {
+    "Factors": [
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillStationsPack", "Min": 1 },
+      { "Factor": "hytale:mod_installed", "Param": "Ziggfreed:MMOSkillTree", "Min": 1 }
+    ]
+  },
+  "Entries": { "Ids": [ "SawmillProgression", "DisenchantingProgression", "DisenchantingGreaterProgression" ] },
+  "Sections": [
+    {
+      "Heading": "mmoskilltree.stations.form.xp.heading.rows",
+      "Note": "mmoskilltree.stations.form.xp.note.rows",
+      "Fields": [
+        { "Path": "ContributionWords", "Kind": "List", "Label": "mmoskilltree.stations.form.xp.rows", "Hint": "mmoskilltree.stations.form.xp.rows.hint" }
+      ]
+    },
+    {
+      "Heading": "mmoskilltree.stations.form.xp.heading.ladder",
+      "Note": "mmoskilltree.stations.form.xp.note.ladder",
+      "Fields": [
+        { "Path": "ContributionLadderWords", "Kind": "List", "Label": "mmoskilltree.stations.form.xp.ladder", "Hint": "mmoskilltree.stations.form.xp.ladder.hint" }
+      ]
+    }
+  ]
+}

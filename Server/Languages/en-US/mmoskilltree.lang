@@ -435,3 +435,15 @@ achievement.category.stations.disenchanting = Disenchanting
 
 # ---- Station talent effects (the buff bar names the Crafting tree's station talents give) ----
 effect.second_shift = Second Shift
+
+# ---- Station XP owner screen (/zigadmin) ----
+stations.form.xp.title = Station XP
+stations.form.xp.desc = The skill XP each station pays for one finished cycle, and the ladder that raises it for a better tool or piece.
+stations.form.xp.heading.rows = XP per cycle
+stations.form.xp.note.rows = What a station pays each time a cycle finishes, before the ladder below.
+stations.form.xp.rows = XP rows
+stations.form.xp.rows.hint = One row for each skill the station pays, written as the skill, an equals sign and the XP, separated by commas (WOODCUTTING=30, CRAFTING=15). Change an amount, or leave a row out to stop paying that skill. A skill the pack does not pay here cannot be added. Reset goes back to the pack.
+stations.form.xp.heading.ladder = XP ladder
+stations.form.xp.note.ladder = A better tool or piece multiplies every row above once the worker's level is high enough for it.
+stations.form.xp.ladder = XP ladder floors
+stations.form.xp.ladder.hint = Each floor is a threshold, an equals sign and the multiple it gives, separated by commas (11=1.5, 22=2). The threshold is how good the tool or piece scores, and each floor keeps the level it asks of the worker. Reset goes back to the pack.
