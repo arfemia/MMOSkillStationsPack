@@ -4,7 +4,7 @@
   "Parent": "Mmo_Trainer",
   "Enabled": true,
   "Where": { "GameplayConfig": ["ZiggfreedCommon_Hub"] },
-  "Identity": { "Role": "Mmo_Sawyer" },
+  "Identity": { "Role": "Mmo_Sawyer", "Aliases": [] },
   "Anchor": {
     "Custom": {
       "Provider": "ziggfreedcommon:hub",
