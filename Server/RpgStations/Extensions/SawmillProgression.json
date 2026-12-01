@@ -90,7 +90,6 @@
     "Lootables": ["SawmillLuckFinds", "SawmillDeepFinds", "Mmo_Sawmill_Treasure_Luck", "Mmo_Sawmill_Treasure_Deep",
       "SawmillOutputLadders", "Mmo_Sawmill_Bulk_Order", "SawmillMasterworkBonus", "Mmo_Sawmill_Talents",
       "Mmo_Sawmill_Find_Essence", "Mmo_Sawmill_Sap_Tap", "Mmo_Sawmill_Second_Shift", "Mmo_Sawmill_Quarter_Saw",
-      "Mmo_Sawmill_Heartwood", "Mmo_Sawmill_Masterwork_Hand"]
-      "Mmo_Sawmill_Tallies"]
+      "Mmo_Sawmill_Heartwood", "Mmo_Sawmill_Masterwork_Hand", "Mmo_Sawmill_Tallies"]
   }
 }
