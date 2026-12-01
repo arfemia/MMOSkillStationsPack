@@ -1,0 +1,7 @@
+{
+  "$Comment": "Reclaimer's count (Crafting, Salvager Mastery): the pieces its holder unmade at a Disenchanting Table today, starting over at 10 (Wraps), so it reads 0 on the first piece of the day and on every tenth after it, which is when Mmo_Disenchant_Rites rolls the piece's Essence of Life and finds a second time. Kept on the player's record and set back each day (Keep.Saved, Keep.Daily); counted by Mmo_Disenchant_Tallies after the ritual's own rolls. Retune its size (the one in every N) on the Counters screen.",
+  "Requires": {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Reclaimer", "Min": 1}]},
+  "Size": {"Base": 10},
+  "Wraps": true,
+  "Keep": {"Saved": true, "Daily": true}
+}

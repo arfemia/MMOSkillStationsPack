@@ -1,0 +1,9 @@
+{
+  "$Comment": "The last roll of every Disenchanting Table ritual: it rolls Mmo_Disenchant_Tallies, the trees' per-player counts, as it pays. A pass decides every roll before it pays any, so a table this roll names is decided only now, after every other roll of the ritual has paid: the counts it moves were read as they stood before this ritual, and it sees every find the ritual paid. Extensions/DisenchantingProgression.json (and its greater child) list it last, and so do the payout beats it inserts for Quick Unmaking and Strip Down, so every ritual counts; keep it last wherever it is named.",
+  "Rolls": [
+    {
+      "Trigger": "Cycle",
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Tallies", "Trigger": "Cycle" } } ] }
+    }
+  ]
+}

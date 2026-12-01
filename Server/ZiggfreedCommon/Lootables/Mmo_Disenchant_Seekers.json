@@ -103,6 +103,98 @@
       "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Treasure_Hunter", "Min": 1 } ],
       "Chance": { "Base": 50.0 },
       "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "DisenchantTrophy", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Lucky Charm: the first ritual of the day (the counter Mmo_Enchanting_Rituals_Today still at 0) rolls every find again (Mmo_Disenchant_Find_Rolls). Mmo_Disenchant_Tallies counts the ritual afterwards.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Charm", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Rituals_Today", "Max": 0 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Lucky Charm at its second rank: the second ritual of the day rolls every find again too.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Charm", "Min": 2 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Rituals_Today", "Min": 1, "Max": 1 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Searching Rite, its marks full at 5 (no Searching Rite II): every find again twice, once for every 2 marks, then the marks clear. Mmo_Disenchant_Tallies adds a mark after a ritual with no find.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Max": 0 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Search_Marks", "Min": 5 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Search_Marks", "Clear": "true" } }
+      ] }
+    },
+    {
+      "$Comment": "Searching Rite with Searching Rite II at rank 1: marks full at 7, every find again three times, then the marks clear.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Min": 1, "Max": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Search_Marks", "Min": 7 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Search_Marks", "Clear": "true" } }
+      ] }
+    },
+    {
+      "$Comment": "Searching Rite with Searching Rite II at rank 2: marks full at 9, every find again four times, then the marks clear.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Min": 2 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Search_Marks", "Min": 9 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Search_Marks", "Clear": "true" } }
+      ] }
+    },
+    {
+      "$Comment": "Void Beacon (the Seeker's Mastery, file Voidcaller): the first ritual of the day on a piece of item level 45 or higher (the daily counter Mmo_Enchanting_Void_Beacon still at 0) is sure to pay one Essence of the Void, a find (it marks the ritual as one that found something), and the counter then reads 1 until the day turns.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Voidcaller", "Min": 1 },
+        { "Factor": "hytale:item_level", "Min": 45 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Void_Beacon", "Max": 0 }
+      ],
+      "Grants": {
+        "Items": [ { "Item": "Ingredient_Void_Essence", "Count": 1 } ],
+        "Rewards": [
+          { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Void_Beacon", "Add": "1" } },
+          { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Ritual_Found", "Add": "1" } }
+        ]
+      },
+      "Cue": "Cue:Void_Find"
+    },
+    {
+      "$Comment": "Patient Seeker (the Seeker's Trade): on every third ritual (its round, the counter Mmo_Enchanting_Patient_Count, starting over at 3, reading 2) every find rolls twice more, three times in all; on the other two the find tables' Requires shut them for this talent's holder. Mmo_Disenchant_Tallies counts the ritual afterwards.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Patient_Count", "Min": 2 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } }
+      ] }
     }
   ]
 }

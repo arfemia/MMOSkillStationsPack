@@ -1,0 +1,71 @@
+{
+  "$Comment": "The counts the Crafting and Enchanting trees keep per player at both Disenchanting Tables, moved once a ritual's rolls are done. Each is a CommonLib counter (Server/ZiggfreedCommon/Counters/MMOSkillStationsPack/, and the MMO's Mmo_Enchanting_Healing_Charge), moved by a Counter reward and read by ziggfreedcommon:counter_stacks; a counter's size, its round (Wraps), its daily start-over and its lapse are its own file's, and an owner tunes them on the Counters screen of /zigadmin. Nothing names this table but Mmo_Disenchant_Tally_Pass, which Extensions/DisenchantingProgression.json (and its greater child) lists LAST: a pass decides every roll before it pays any, and this table is rolled only as that last roll pays, so every roll that reads a count (Mmo_Disenchant_Rites, Mmo_Disenchant_Seekers and the find tables' Requires) read it as it stood before this ritual, and the rows below that ask whether the ritual found anything (Mmo_Enchanting_Ritual_Found, which every find table's paying roll adds to) see every find it paid. Each row is gated on its talent's own record, so nobody without it counts anything here.",
+  "Rolls": [
+    {
+      "$Comment": "Reclaimer: one more piece unmade today (starts over at 10, back to 0 each day).",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Reclaimer", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Crafting_Unmade_Today", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Unbroken Rite: one more ritual in the run (it lapses two minutes after the last); from 5 on, its StationEssence grant counts.",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Unbroken_Rite", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Ritual_Streak", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Healing Circle (file Wellspring): one more charge for Essence Heal, up to 3.",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Wellspring", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Healing_Charge", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Lucky Charm: one more ritual today.",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Charm", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Rituals_Today", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Searching Rite: a ritual with no find adds a mark (up to the counter's size: 5, 2 more a rank of Searching Rite II). This row is for a holder without Patient Seeker.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Max": 0 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Ritual_Found", "Max": 0 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Search_Marks", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Searching Rite beside Patient Seeker: only a ritual whose finds were open (the round read 2, before the row below moves it) and found nothing adds a mark, so the two rituals in three Patient Seeker shuts never fill the marks.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Patient_Count", "Min": 2 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Ritual_Found", "Max": 0 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Search_Marks", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Patient Seeker: one more ritual in its round of three (starts over at 3).",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Patient_Count", "Add": "1" } } ] }
+    },
+    {
+      "$Comment": "Lucky Streak: a ritual that paid a find starts the minute (the MMO's effect Mmo_Enchanting_Recent_Find, 60 seconds) in which the talent's StationFind grant counts.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Streak", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Ritual_Found", "Min": 1 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Effect", "Params": { "Effect": "Mmo_Enchanting_Recent_Find", "DurationSeconds": "60" } } ] }
+    },
+    {
+      "$Comment": "The ritual's find mark is spent: empty it for the next ritual.",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Ritual_Found", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Ritual_Found", "Clear": "true" } } ] }
+    }
+  ]
+}

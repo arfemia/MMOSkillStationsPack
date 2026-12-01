@@ -73,6 +73,17 @@
         "Base": 24,
         "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Lumberyard_II", "Weight": 4 } ]
       }
+    },
+    "Carry": {
+      "$Comment": "Warm Bench (Crafting, Joiner): a Sawmill session started within 60 seconds of your last one here (180 at the second rank) carries on its cycle count, so the finds that wait on it (cycle 5 onward for the trophy chase) keep going. -60 plus 120 a rank: nothing without the talent.",
+      "Within": {
+        "Base": -60,
+        "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Warm_Bench", "Weight": 120 } ]
+      }
+    },
+    "Intake": {
+      "$Comment": "Timber Line (Crafting, Joiner, Mastery): a block you break within 64 blocks of a Lumberyard pile you have loaded sends its drops into the nearest such pile that has room, so a felling run fills the mill; what the pile cannot take drops as ever. Nothing without the talent.",
+      "Within": { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Timber_Line", "Weight": 64 } ] }
     }
   },
   "Bonus": {
@@ -80,5 +91,6 @@
       "SawmillOutputLadders", "Mmo_Sawmill_Bulk_Order", "SawmillMasterworkBonus", "Mmo_Sawmill_Talents",
       "Mmo_Sawmill_Find_Essence", "Mmo_Sawmill_Sap_Tap", "Mmo_Sawmill_Second_Shift", "Mmo_Sawmill_Quarter_Saw",
       "Mmo_Sawmill_Heartwood", "Mmo_Sawmill_Masterwork_Hand"]
+      "Mmo_Sawmill_Tallies"]
   }
 }

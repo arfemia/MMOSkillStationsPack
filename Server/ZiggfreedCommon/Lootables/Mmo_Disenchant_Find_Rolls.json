@@ -1,0 +1,16 @@
+{
+  "$Comment": "Every find of a Disenchanting Table ritual rolled once more, as one table, so a talent that rolls a ritual's finds again names this one table instead of listing the six. Its one roll grants a Lootable reward for each find table with Trigger Cycle (the Void essence in this pack's same-id Disenchant_Void, the luck-weighted Mmo_Disenchant_Void_Finds, the flat Voidheart Mmo_Disenchant_Voidheart_Base, the luck-weighted Mmo_Disenchant_Voidheart, the disenchanter's kit Disenchant_Kit and the grimoire chase DisenchantTrophy), each judged against this same ritual and every gate it carries (Kit Rite's Requires on the Void tables, Patient Seeker's on all six), so a second roll never pays what the first could not. No action names it: Lucky Charm, Searching Rite and Patient Seeker (Mmo_Disenchant_Seekers) and Reclaimer (Mmo_Disenchant_Rites) grant it, once for each extra roll. A find table added to the tables belongs here too.",
+  "Rolls": [
+    {
+      "Trigger": "Cycle",
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Disenchant_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Void_Finds", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Voidheart_Base", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Voidheart", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Disenchant_Kit", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "DisenchantTrophy", "Trigger": "Cycle" } }
+      ] }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "$Comment": "Mmo_Disenchant_Seekers' Void Rite and Treasure Hunter rolls for the one find only the Greater Disenchanting Table has, its extra Void essence chance (Mmo_Disenchant_Greater_Void): named by Extensions/DisenchantingGreaterProgression.json alone, so the lesser table never rolls it. Each roll is gated on the talent's own record (ziggfreedcommon:track_pick), the Void Rite thresholds and their Seeker's Practice steps matching Mmo_Disenchant_Seekers exactly; retune the two together.",
+  "$Comment": "Mmo_Disenchant_Seekers' and Mmo_Disenchant_Rites' repeat rolls (Void Rite, Treasure Hunter, Lucky Charm, Searching Rite, Patient Seeker and Reclaimer) for the one find only the Greater Disenchanting Table has, its extra Void essence chance (Mmo_Disenchant_Greater_Void): named by Extensions/DisenchantingGreaterProgression.json alone, so the lesser table never rolls it. Each roll is gated on the talent's own record (ziggfreedcommon:track_pick), its thresholds, counts and steps matching Mmo_Disenchant_Seekers and Mmo_Disenchant_Rites exactly (a pass decides every roll before it pays any, so these read the counts as those two do, before Searching Rite's marks clear); retune them together.",
   "Rolls": [
     {
       "$Comment": "Void Rite before Seeker's Practice: from item level 30.",
@@ -36,6 +36,87 @@
       "Trigger": "Cycle",
       "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Treasure_Hunter", "Min": 1 } ],
       "Chance": { "Base": 50.0 },
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Lucky Charm: the first ritual of the day rolls the greater table's Void essence again too (Mmo_Disenchant_Seekers rolls the other finds).",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Charm", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Rituals_Today", "Max": 0 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Lucky Charm at its second rank: the second ritual of the day too.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Charm", "Min": 2 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Rituals_Today", "Min": 1, "Max": 1 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Searching Rite, its marks full at 5: the greater table's Void essence again twice (Mmo_Disenchant_Seekers rolls the other finds and clears the marks).",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Max": 0 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Search_Marks", "Min": 5 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } }
+      ] }
+    },
+    {
+      "$Comment": "Searching Rite with Searching Rite II at rank 1: marks full at 7, three times.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Min": 1, "Max": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Search_Marks", "Min": 7 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } }
+      ] }
+    },
+    {
+      "$Comment": "Searching Rite with Searching Rite II at rank 2: marks full at 9, four times.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1 },
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Min": 2 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Search_Marks", "Min": 9 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } }
+      ] }
+    },
+    {
+      "$Comment": "Patient Seeker: on every third ritual the greater table's Void essence rolls twice more, as the other finds do.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Patient_Count", "Min": 2 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } }
+      ] }
+    },
+    {
+      "$Comment": "Reclaimer (Crafting): the first piece unmade each day and one in every 10 after it roll the greater table's Void essence again too (Mmo_Disenchant_Rites rolls the rest).",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Reclaimer", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Crafting_Unmade_Today", "Max": 0 }
+      ],
       "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Greater_Void", "Trigger": "Cycle" } } ] }
     }
   ]

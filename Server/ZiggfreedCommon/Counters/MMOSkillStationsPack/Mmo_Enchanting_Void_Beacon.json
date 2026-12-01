@@ -1,0 +1,6 @@
+{
+  "$Comment": "Void Beacon's day (Enchanting, the Seeker's Mastery, file Voidcaller): 0 until its holder's first ritual of the day on a piece of item level 45 or higher pays its sure Essence of the Void (Mmo_Disenchant_Seekers), then 1 until the server's day turns. Kept on the player's record and set back each day (Keep.Saved, Keep.Daily).",
+  "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Voidcaller", "Min": 1 } ] },
+  "Size": { "Base": 1 },
+  "Keep": { "Saved": true, "Daily": true }
+}

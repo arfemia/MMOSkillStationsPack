@@ -1,0 +1,6 @@
+{
+  "$Comment": "Lucky Charm's count (Enchanting, Seeker): the rituals its holder finished today at a Disenchanting Table (Mmo_Disenchant_Tallies), so Mmo_Disenchant_Seekers can roll the first ritual's finds again (the first two at the second rank). Kept on the player's record and set back each day (Keep.Saved, Keep.Daily). Retune it on the Counters screen.",
+  "Requires": {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Charm", "Min": 1}]},
+  "Size": {"Base": 1000},
+  "Keep": {"Saved": true, "Daily": true}
+}

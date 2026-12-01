@@ -1,0 +1,7 @@
+{
+  "$Comment": "Patient Seeker's round (Enchanting, a face of the Seeker's Trade): one more for every ritual its holder finishes (Mmo_Disenchant_Tallies), starting over at 3 (Wraps), so it reads 0, 1, 2 and again. The find tables stay shut for its holder while it reads 0 or 1, and on 2 (every third ritual) Mmo_Disenchant_Seekers rolls the finds twice more. Kept on the player's record (Keep.Saved). Retune the round on the Counters screen; the talent's words take the number from its pick, so retune both together.",
+  "Requires": {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1}]},
+  "Size": {"Base": 3},
+  "Wraps": true,
+  "Keep": {"Saved": true}
+}

@@ -1,5 +1,5 @@
 {
-  "$Comment": "The Enchanting trades that pay the base Essence wage AGAIN at both Disenchanting Tables, each read off the talent's own record (ziggfreedcommon:track_pick) and gated on it, so nobody without the talent rolls here: Purist (the Essence Trade) on half of all rituals, Rite of Plenty (the Rite) on half of them and a tenth more a rank of Rite Practice, and Essence Only (the Essence Trade) on two in five. Each grants a Lootable reward naming the jar's wage table, Disenchant_Essence (this pack's same-id copy), against this same ritual, so the second wage is the first one's size and keeps its gate: a rite that gives the wage up gives up its repeats too. Rite of Plenty and Essence Only also put the essence-only route ahead of the salvage rows (Extensions/DisenchantingProgression.json, Recipe.Fallback.EssenceOnly.PreferWhen), so their holder gives up the return for the essence. Named by Extensions/DisenchantingProgression.json (and its greater child). Every chance is balance data; retune by shipping a same-id file from a pack loading after this one.",
+  "$Comment": "The Enchanting trades that pay the base Essence wage AGAIN at both Disenchanting Tables, each read off the talent's own record (ziggfreedcommon:track_pick) and gated on it, so nobody without the talent rolls here: Purist (the Essence Trade) on half of all rituals, Rite of Plenty (the Rite) on half of them and a tenth more a rank of Rite Practice, and Essence Only (the Essence Trade) on two in five. Each grants a Lootable reward naming the jar's wage table, Disenchant_Essence (this pack's same-id copy), against this same ritual, so the second wage is the first one's size and keeps its gate: a rite that gives the wage up gives up its repeats too. Rite of Plenty and Essence Only also put the essence-only route ahead of the salvage rows (Extensions/DisenchantingProgression.json, Recipe.Fallback.EssenceOnly.PreferWhen), so their holder gives up the return for the essence. Reclaimer (Crafting, the Salvager's Mastery) rolls the wage, the luck-sized pay and every find a second time on the first piece its holder unmakes each day and one in every 10 after it (its counter, Mmo_Crafting_Unmade_Today). Named by Extensions/DisenchantingProgression.json (and its greater child). Every chance is balance data; retune by shipping a same-id file from a pack loading after this one.",
   "Rolls": [
     {
       "$Comment": "Purist: half of all rituals pay the base wage a second time, the price being every Greater Essence roll (Mmo_Disenchant_Greater_Essence turns itself off for Purist). The tree never lets Rite of Purity be held beside it.",
@@ -25,6 +25,19 @@
       "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Essence_Only", "Min": 1 } ],
       "Chance": { "Base": 40.0 },
       "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Disenchant_Essence", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Reclaimer (Crafting, the Salvager's Mastery): the first piece unmade each day and one in every 10 after it (the counter Mmo_Crafting_Unmade_Today, starting over at 10 and back to 0 each day, reading 0) roll their Essence of Life (the base wage and the luck-sized pay) and every find a second time. Mmo_Disenchant_Tallies counts the piece once the ritual's rolls are done.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Reclaimer", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Crafting_Unmade_Today", "Max": 0 }
+      ],
+      "Grants": { "Rewards": [
+        { "Kind": "Lootable", "Params": { "Lootable": "Disenchant_Essence", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Essence_Pay", "Trigger": "Cycle" } },
+        { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Find_Rolls", "Trigger": "Cycle" } }
+      ] }
     }
   ]
 }

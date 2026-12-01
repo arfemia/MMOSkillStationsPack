@@ -1,0 +1,6 @@
+{
+  "$Comment": "Searching Rite's marks (Enchanting, Seeker Specialty): a ritual with no find adds one (Mmo_Disenchant_Tallies, reading Mmo_Enchanting_Ritual_Found), up to 5, 2 more a rank of Searching Rite II (the Size formula); a ritual started with them full rolls its finds again once for every 2 marks and clears them (Mmo_Disenchant_Seekers). Kept on the player's record (Keep.Saved), so they carry over between the two tables and between sessions. Retune the base size on the Counters screen; the talent's words take the numbers from its pick, so retune both together.",
+  "Requires": {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1}]},
+  "Size": {"Base": 5, "Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite_II", "Weight": 2}]},
+  "Keep": {"Saved": true}
+}

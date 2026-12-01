@@ -1,7 +1,8 @@
 {
-  "$Comment": "The Greater Disenchanting Table's extra Void essence chance, the jar's own second roll of Disenchant_Greater_Bonus unchanged (gear of item level 20 and up, 2 percent plus 0.3 per item level under a 20 percent ceiling, one essence), moved into a table of its own so it can carry a Requires: Kit Rite (an Enchanting talent, a face of the Seeker's Rite, read off the talent's own record, ziggfreedcommon:track_pick) trades the Void finds away, and the Not shuts this table for that talent's holder alone, so everyone else, and a server with Enchanting switched off or no Enchanting track at all, is paid as always. Named by Extensions/DisenchantingGreaterProgression.json alone, so the lesser table never rolls it; Void Rite and Treasure Hunter roll it again from Mmo_Disenchant_Greater_Rites. A jar retune of the roll means copying it here again.",
+  "$Comment": "The Greater Disenchanting Table's extra Void essence chance, the jar's own second roll of Disenchant_Greater_Bonus unchanged (gear of item level 20 and up, 2 percent plus 0.3 per item level under a 20 percent ceiling, one essence), moved into a table of its own so it can carry a Requires: Kit Rite (an Enchanting talent, a face of the Seeker's Rite, read off the talent's own record, ziggfreedcommon:track_pick) trades the Void finds away, and the Not shuts this table for that talent's holder alone, so everyone else, and a server with Enchanting switched off or no Enchanting track at all, is paid as always. Named by Extensions/DisenchantingGreaterProgression.json alone, so the lesser table never rolls it; every talent that rolls a ritual's finds again (Void Rite, Treasure Hunter, Lucky Charm, Searching Rite, Patient Seeker, Reclaimer) rolls it again from Mmo_Disenchant_Greater_Rites. A jar retune of the roll means copying it here again. A find here also marks the ritual as one that found something (the Counter reward Mmo_Enchanting_Ritual_Found, for a holder of Searching Rite or Lucky Streak alone, which Mmo_Disenchant_Tallies reads once the ritual's rolls are done), and Patient Seeker shuts this table for its holder on two rituals in three, as it shuts the other find tables.",
   "Requires": {
     "Not": [
+      { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1 }, { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Patient_Count", "Max": 1 }, { "Factor": "rpgstations:cycle_count", "Min": 1 } ] },
       { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Kit_Rite", "Min": 1 } ] }
     ]
   },
@@ -17,7 +18,8 @@
         "Clamp": { "Max": 20 }
       },
       "Grants": {
-        "Items": [ { "Item": "Ingredient_Void_Essence", "Count": 1 } ]
+        "Items": [ { "Item": "Ingredient_Void_Essence", "Count": 1 } ],
+        "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Ritual_Found", "Add": "1" } } ]
       },
       "Cue": "Cue:Void_Find"
     }
