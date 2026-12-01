@@ -28,14 +28,14 @@
       }
     },
     {
-      "$Comment": "Luck invested: a quarter of a unit once Enchanting's station yield reaches 45, about what the full kit and part of the mastery give.",
+      "$Comment": "Luck invested: a quarter of a unit once Enchanting's station yield reaches 45, about what the full kit and part of the mastery give. It reads the stat as it stands at a Disenchanting Table (station_stat), exactly the stat at the table and what its talents would give away from it, so a field breakdown with the Salvager's Kit counts the same talents as a ritual.",
       "Trigger": "Cycle",
       "Conditions": [
         { "Factor": "hytale:item_level", "Min": 15 }
       ],
       "Ladder": {
         "Factors": [
-          { "Factor": "hytale:stat", "Param": "StationYield_Enchanting", "Weight": 1.0 }
+          { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Enchanting@Disenchanting_Table", "Weight": 1.0 }
         ],
         "Floors": [
           { "Min": 45, "Grants": { "Rewards": [ { "Kind": "rpgstations:output_items", "Params": { "Count": "0.25" } } ] } }

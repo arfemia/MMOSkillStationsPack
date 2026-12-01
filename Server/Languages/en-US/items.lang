@@ -38,3 +38,5 @@ MMO_Armor_Woodcutter_Novice_Head.name = Woodcutter's Novice Cap
 MMO_Armor_Woodcutter_Novice_Head.description = Not part of the Woodcutter's Kit: the proper kit is leather, and comes a piece at a time.\n\n<i>A plain wooden cap, Sawyer Marn's gift to a new sawyer.</i>
 MMO_Weapon_Spellbook_Grimoire_Orrin.name = Orrin's Grimoire
 MMO_Weapon_Spellbook_Grimoire_Orrin.description = Casts like any grimoire. In hand at a Disenchanting Table it hurries the rite and turns up finds a little more often. The tables will not take it.\n\n<i>Enchanter Orrin carried it out of the cult and has been rewriting it ever since.</i>
+MMO_Tool_Salvagers_Kit.name = Salvager's Kit
+MMO_Tool_Salvagers_Kit.description = Use it to break a piece of gear down where you stand. Only someone with the Field Salvage talent can.
