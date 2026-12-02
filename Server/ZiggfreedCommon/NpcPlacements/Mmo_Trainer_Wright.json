@@ -1,5 +1,5 @@
 {
-  "$Comment": "Wright Tamsin, the stations' crafting trainer, teaching Crafting and Building at the second counter of the artisans' stall in MMO Skill Tree's Adventurers' Hall, beside Artisan Odda (Custom anchor, Provider ziggfreedcommon:hub, so she follows the hall to any lot). A child of the MMO's Mmo_Trainer, which says how every trainer works: everything not written here (the lifecycle, the trainer page's parts, the reach) comes from there. Her look is this pack's Mmo_Wright role; pressing F opens her trainer conversation (Dialogues/MMOSkillTree/Mmo_Trainer_Wright.json), whose Train answer opens her trainer page. She teaches every lesson whose Where names Mmo_Trainer_Wright (this pack's TrackPicks/MMOSkillTree/Stations files name her on Crafting's and Building's abilities, beside Odda and the Skill Trainer). Requires keeps her away, and teaching nothing, while the stations feature is off or the hall does not stand (ziggfreedcommon:hub_district Min 1; written here because a child would otherwise take the Skill Trainer's stand-in rule). Switch her off on the NPC Placements screen (/zigadmin) and her lessons stay with Odda.",
+  "$Comment": "Wright Tamsin, the stations' crafting trainer, teaching Crafting and Building at the second counter of the artisans' stall in MMO Skill Tree's Adventurers' Hall, beside Artisan Odda (Custom anchor, Provider ziggfreedcommon:hub, so she follows the hall to any lot). A child of the MMO's Mmo_Trainer, which says how every trainer works: everything not written here (the lifecycle, the trainer page's parts, the reach) comes from there. Her look is this pack's Mmo_Wright role; pressing F opens her trainer conversation (Dialogues/MMOSkillTree/Mmo_Trainer_Wright.json), whose Train answer opens her trainer page. While she stands she takes Crafting and Building over from Artisan Odda (Trainer.Takes): every lesson, talent task and line of those two skills that names Odda names Tamsin instead, and Odda teaches none of them. No lesson file names her. Requires keeps her away, and teaching nothing, while the stations feature is off or the hall does not stand (ziggfreedcommon:hub_district Min 1; written here because a child would otherwise take the Skill Trainer's stand-in rule). Switch her off on the NPC Placements screen (/zigadmin) and Odda teaches Crafting and Building again.",
   "Name": "Mmo_Trainer_Wright",
   "Parent": "Mmo_Trainer",
   "Enabled": true,
@@ -19,6 +19,7 @@
   },
   "Interact": { "Dialogue": "Mmo_Trainer_Wright" },
   "Trainer": {
-    "Tracks": [ "Crafting", "Building" ]
+    "Tracks": [ "Crafting", "Building" ],
+    "Takes": [ { "From": "Mmo_Trainer_Crafting", "Tracks": [ "Crafting", "Building" ] } ]
   }
 }

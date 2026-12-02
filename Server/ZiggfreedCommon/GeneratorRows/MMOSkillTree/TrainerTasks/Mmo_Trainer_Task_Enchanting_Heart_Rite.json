@@ -1,0 +1,17 @@
+{
+  "$Comment": "A lighter of the two tasks Orrin pays a Mastery Point for, collected from the quest list like any reward (the hall's own trainers pay two each). This file replaces the MMO's row of the same id with Points 1 and PaysKey Claim added; keep every other value equal to the MMO row's (Mmo_Trainer_Task_Enchanting_Heart_Rite.json in MMO Skill Tree). The giver is still written as the hall trainer: Orrin has taken Enchanting over (Trainer.Takes), so the task is given and named by Orrin while this pack stands. The quest is the same one, so a player who finished it before the pack was installed is not paid, and a point already collected stays collected if the pack is removed. Retune it on the Trainer Tasks screen (/zigadmin).",
+  "Parent": "Mmo_Trainer_Task_Xp_Light",
+  "Set": "Mmo_Trainer_Tasks",
+  "Order": 31,
+  "Values": {
+    "Skill": "Enchanting",
+    "SkillKey": "enchanting",
+    "Face": "Heart_Rite",
+    "FaceId": "heart_rite",
+    "FaceKey": "mmoskilltree.tree.artisans.enchanting.heart_rite",
+    "Trainer": "Mmo_Trainer_Crafting",
+    "Points": 1,
+    "PaysKey": "Claim",
+    "Order": 31
+  }
+}
