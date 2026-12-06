@@ -106,13 +106,13 @@ title.first_sawmiller.name = First Sawmiller
 title.first_sawmiller.flavor = Pulled the server's first Sawmiller's Hatchet out of a mill.
 title.first_sawmiller.display = {0}, First Sawmiller
 achievement.sawmill_standing_account.title = Standing Account
-achievement.sawmill_standing_account.desc = Fill Sawyer Marn's standing order {0} times.
+achievement.sawmill_standing_account.desc = Fill Woodcutting Trainer Marn's standing order {0} times.
 achievement.sawmill_master_sawyer.title = Master Sawyer
-achievement.sawmill_master_sawyer.desc = Finish Sawyer Marn's sawmill jobs.
+achievement.sawmill_master_sawyer.desc = Finish Woodcutting Trainer Marn's sawmill jobs.
 achievement.sawmill_trim_account.title = Trim Account
-achievement.sawmill_trim_account.desc = Fill Sawyer Marn's trim order {0} times.
+achievement.sawmill_trim_account.desc = Fill Woodcutting Trainer Marn's trim order {0} times.
 achievement.sawmill_marns_own.title = Marn's Own
-achievement.sawmill_marns_own.desc = Bring Sawyer Marn the makings of a hatchet, haft to head, and let him fit it.
+achievement.sawmill_marns_own.desc = Bring Woodcutting Trainer Marn the makings of a hatchet, haft to head, and let him fit it.
 
 achievement.announce.sawmill_shift_t3.title = Mill Hand!
 achievement.announce.sawmill_lumber_t3.title = The Whole Yard!
@@ -188,7 +188,7 @@ dialogue.mmo_sawyer.opt.enchanter_who = Who's the priest next to you?
 dialogue.mmo_sawyer.enchanter_intro.text = Him? Outlander, by the robes, and a Kweebec learns to watch those. He's not swung at anybody yet. Orrin, he calls himself. He keeps a table over there that takes gear apart and gives the makings back, and he's been wanting somebody to use it.\nGo on over and say hello. Tell him I sent you. He talks like a book, mind.
 dialogue.mmo_sawyer.enchanter_intro.opt.accept = I'll go and see him.
 dialogue.mmo_sawyer.enchanter_intro.opt.back = Maybe later.
-dialogue.mmo_sawyer.enchanter_brief.text = He's the one at my shoulder with a book in his hand. <color is="#ffd97a">Enchanter Orrin</color>. Say hello and he'll do the rest of the talking.
+dialogue.mmo_sawyer.enchanter_brief.text = He's the one at my shoulder with a book in his hand. <color is="#ffd97a">Enchanting Trainer Orrin</color>. Say hello and he'll do the rest of the talking.
 
 quest.meet_the_enchanter.title = A Word with Orrin
 quest.meet_the_enchanter.flavor = There's a priest in Outlander robes beside Marn on the temple's landing, with a book and a table nobody else will touch. He walked out on the cult, he says. Take the Way to the Temple and say hello.
@@ -282,7 +282,7 @@ achievement.disenchanting_voidheart_t2.title = Still Beating
 achievement.disenchanting_voidheart_t3.title = Heart Keeper
 achievement.disenchanting_voidheart.desc = Find {0} {0, plural, one {Voidheart} other {Voidhearts}} at a Disenchanting Table.
 achievement.disenchanting_every_blade.title = Every Blade
-achievement.disenchanting_every_blade.desc = Unmake a weapon of every family at a Disenchanting Table, from axe to wand. Enchanter Orrin sells the wand and the blowgun.
+achievement.disenchanting_every_blade.desc = Unmake a weapon of every family at a Disenchanting Table, from axe to wand. Enchanting Trainer Orrin sells the wand and the blowgun.
 achievement.disenchanting_every_slot.title = Head to Heel
 achievement.disenchanting_every_slot.desc = Unmake head, chest, hands and legs at a Disenchanting Table, {0} pieces of each.
 achievement.disenchanting_tools.title = Tools Down
@@ -301,15 +301,15 @@ title.first_disenchanter.name = First Disenchanter
 title.first_disenchanter.flavor = Drew the server's first Disenchanter's Grimoire out of a table.
 title.first_disenchanter.display = {0}, First Disenchanter
 achievement.disenchanting_rites_account.title = Rites Kept
-achievement.disenchanting_rites_account.desc = Keep Enchanter Orrin's unmaking rites {0} times.
+achievement.disenchanting_rites_account.desc = Keep Enchanting Trainer Orrin's unmaking rites {0} times.
 achievement.disenchanting_threads_account.title = Threads Account
-achievement.disenchanting_threads_account.desc = Fill Enchanter Orrin's order of loose threads {0} times.
+achievement.disenchanting_threads_account.desc = Fill Enchanting Trainer Orrin's order of loose threads {0} times.
 achievement.disenchanting_weekly_account.title = Weeks Unmade
-achievement.disenchanting_weekly_account.desc = Finish Enchanter Orrin's week of unmaking {0} times.
+achievement.disenchanting_weekly_account.desc = Finish Enchanting Trainer Orrin's week of unmaking {0} times.
 achievement.disenchanting_master.title = Master Disenchanter
-achievement.disenchanting_master.desc = See Enchanter Orrin's jobs through to the greater table.
+achievement.disenchanting_master.desc = See Enchanting Trainer Orrin's jobs through to the greater table.
 achievement.disenchanting_orrins_own.title = Orrin's Own
-achievement.disenchanting_orrins_own.desc = Bring Enchanter Orrin a Voidheart and take his grimoire.
+achievement.disenchanting_orrins_own.desc = Bring Enchanting Trainer Orrin a Voidheart and take his grimoire.
 
 achievement.announce.disenchanting_unmade_t3.title = A Chest Emptied!
 achievement.announce.disenchanting_unmade_t9.title = Unmaker!
@@ -374,7 +374,7 @@ dialogue.mmo_enchanter.voidheart_offer.opt.accept = I will bring you a Voidheart
 dialogue.mmo_enchanter.voidheart_brief.text = The <b>greater table</b>, until your hands are sure. Then one <b>Voidheart</b>, from wherever you can find it. Take your time. The book has waited longer than you have.
 dialogue.mmo_enchanter.voidheart_ready.text = A <b>Voidheart</b>. Give it here. Yes. It is still beating, in its way.\nThis is my own grimoire, written before I left and rewritten since. It is a lesser book than the one the table gives out, and I know it. It casts, and in hand it hurries the rite and brings the table's finds round a little more often. <color is="#ffd97a">Orrin's Grimoire</color>. It is yours.
 dialogue.mmo_enchanter.voidheart_ready.opt.turnin = Here is the heart.
-dialogue.mmo_enchanter.iron_offer.text = The sawyer is always short of iron, and he says so to anyone in earshot.\nUnmake a few <b>iron hatchets</b> at the table; worn ones will do. The <b>iron ore</b> they give back, carry to <color is="#ffd97a">Sawyer Marn</color>, there beside me. He will pay you for it, and I will not have to listen to him.
+dialogue.mmo_enchanter.iron_offer.text = The sawyer is always short of iron, and he says so to anyone in earshot.\nUnmake a few <b>iron hatchets</b> at the table; worn ones will do. The <b>iron ore</b> they give back, carry to <color is="#ffd97a">Woodcutting Trainer Marn</color>, there beside me. He will pay you for it, and I will not have to listen to him.
 dialogue.mmo_enchanter.iron_offer.opt.accept = I will carry the iron to Marn.
 dialogue.mmo_enchanter.second_offer.text = A table is no use on the far side of the world from you. A second one can stand wherever you do your work.\nUnmake a pile of gear at yours, bring me <b>Essence of Life</b> from the work, and I will build it.
 dialogue.mmo_enchanter.second_offer.opt.accept = I will put the pieces through.
@@ -425,7 +425,7 @@ dialogue.mmo_enchanter.opt.nothing = Nothing for now.
 # greeting. The rest of a trainer's conversation is MMO Skill Tree's shared trainer lines. Marn keeps his contractions,
 # Orrin and Tamsin never use one.
 dialogue.mmo_trainer_sawyer.greet.text = Found my other counter, then. On the landing I saw timber. Up here I teach what a hatchet's for when there's no log in front of it.\nNone of it costs a thing once your <b>Woodcutting</b>'s high enough. Come back as it climbs.
-dialogue.mmo_trainer_enchanter.greet.text = The Kweebecs keep a counter for me beside their spellwright. Here I teach <b>Enchanting</b>: what a piece of gear holds, and how to draw it out with your own hands.\nWhat I teach is yours for nothing once your level is there.
+dialogue.mmo_trainer_enchanter.greet.text = The Kweebecs keep a counter for me beside their magic trainer. Here I teach <b>Enchanting</b>: what a piece of gear holds, and how to draw it out with your own hands.\nWhat I teach is yours for nothing once your level is there.
 dialogue.mmo_trainer_wright.greet.text = If you make it at a station or raise it as a wall, I teach it. <b>Crafting</b> and <b>Building</b>, both.\nNone of it costs you anything once your level is there. Come back whenever a skill climbs.
 
 shop.mmo_enchanter.title = Orrin's Shelf

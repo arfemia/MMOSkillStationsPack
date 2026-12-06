@@ -3,11 +3,11 @@
 A standalone Hytale content pack that ships the **interactive work stations** content: the
 **Sawmill**, a diegetic third-person work loop (press use and your character visibly saws, logs
 turning into planks one cycle at a time) that grants passive Woodcutting + Crafting XP, scaled by
-the held hatchet's power, and **Sawyer Marn**, the character in the Forgotten Temple who hands the
+the held hatchet's power, and **Woodcutting Trainer Marn**, the character in the Forgotten Temple who hands the
 mill out and has work for whoever can feed one. Since 1.1.0 it also carries the MMO layer of
 the **Disenchanting Table** and the **Greater Disenchanting Table** (a long staged ritual unmakes
 one piece of gear, three queued at the greater table, for Enchanting + Crafting XP, Essence of Life
-and luck-weighted finds) and **Enchanter Orrin**, the turned Outlander priest who hands both tables
+and luck-weighted finds) and **Enchanting Trainer Orrin**, the turned Outlander priest who hands both tables
 out.
 
 The MMO progression layered on top comes in these parts:
@@ -33,7 +33,7 @@ The MMO progression layered on top comes in these parts:
   on the sixth rung of the lumber ladder, a hundred and fifty thousand pieces milled. It cuts and wears exactly like
   the trophy, and every stat sits a notch under it (+5 maximum stamina, +22% Woodcutting XP, +12%
   Crafting XP, +22 Woodcutting luck). No crown comes with it, and it opens no tool-gated roll.
-- **Sawyer Marn's work.** Eleven quests, all offered and handed in at the temple: Timber Rights
+- **Woodcutting Trainer Marn's work.** Eleven quests, all offered and handed in at the temple: Timber Rights
   hands over the Sawmill; First Cut, Reading the Grain, Deep in the Wood and A Finer Edge each
   teach one thing the mill does and pay hatchets, boost tokens and XP; A Second Mill pays a
   second mill; Standing Order is a calendar daily paid from a ladder that grows with your
@@ -79,7 +79,7 @@ At the Disenchanting Tables (1.1.0):
   four-piece disenchanter's kit and the Disenchanter's Grimoire. The kit pieces (36 Enchanting luck
   and 18% Enchanting XP across the four) and the grimoire (20 luck, 15% XP while held) grant
   Enchanting luck themselves.
-- **Enchanter Orrin's work**: eighteen quests (an introduction the Adventurer's Guide offers in the
+- **Enchanting Trainer Orrin's work**: eighteen quests (an introduction the Adventurer's Guide offers in the
   temple, which Marn can also hand out, an eight-rung
   unmaking chain that hands over both tables, a side branch paying a second lesser table, Orrin's
   own four-rung chain ending in **Orrin's Grimoire**, a crossover carrying iron to Marn, a daily, a
@@ -124,7 +124,7 @@ bonus) but grant no skill XP and roll no item stats.
 | `Server/RpgStations/Extensions/SawmillProgression.json` | The Sawmill progression layer: an additive `ExtensionAsset` targeting the RPG Stations jar's own Sawmill `Mill` action - per-cycle Woodcutting/Crafting XP on the `mmoskilltree:skill_xp` channel plus the add-on `Bonus.Lootables` references below (the two find bands, the plank ladders, the trophy hatchet's roll and the Crafting tree's talent tables) |
 | `Server/RpgStations/Extensions/SawmillProgression.json` (its `Recipe`, `Tool`, `Pace` and `Work` leaves) | The Crafting tree's Sawmill techniques, as settings on the mill's one `Mill` action for the player who has taken the talent, so everyone else mills as before and anyone's pile is the same pile: Rip Cut saws two logs a cycle for twice the planks and wears the hatchet twice as fast (Mill Practice takes some of that wear off), Quarter Saw makes each cycle half again as long and rolls its finds again, and the Lumberyard keeps sawing a load while you are away (up to 40 logs a load and 24 cycles a gather, more with Lumberyard II) |
 | `Server/RpgStations/Extensions/DisenchantingProgression.json` (its `Recipe`, `StepOverlays` and `Steps` leaves) | The table techniques, as settings on both Disenchanting Tables' one ritual: Quick Unmaking leaves out the Draw beat and pays the return alone, Strip Down gives back a share of the piece's own recipe instead of its salvage, Rite of Plenty and Essence Only trade the salvage return for more Essence of Life, and Treasure Hunter trades half the return for likelier finds |
-| `Server/NPC/Roles/Passive/Mmo_Sawyer.json` | Sawyer Marn: a `Variant` of the MMO jar's quest-giver template, an elder Kweebec treesinger with an iron hatchet in hand |
+| `Server/NPC/Roles/Passive/Mmo_Sawyer.json` | Woodcutting Trainer Marn: a `Variant` of the MMO jar's quest-giver template, an elder Kweebec treesinger with an iron hatchet in hand |
 | `Server/ZiggfreedCommon/NpcPlacements/Mmo_Sawyer_Temple.json` | Where he stands: the Forgotten Temple, beside the merchant's marker across from the Mastery Trainer, gated on the stations feature, kept alive and respawned |
 | `Server/ZiggfreedCommon/Dialogues/MMOSkillTree/Mmo_Sawyer.json` | His conversation (32 screens): the first meeting, a line sending you to the guide if you ask him for work before the guide has introduced you, a screen per quest across all eleven (offer, in progress, ready), what he says once you own a mill, once you have finished the sawmill chain and once you have finished Marn's Edge, three help screens plus a fourth about the woodcutter's kit, and a different greeting when you walk up holding the Sawmiller's Hatchet |
 | `Server/ZiggfreedCommon/Quests/MMOSkillTree/Stations/*.json` | The twelve quests: eleven Marn offers himself, plus `Meet_The_Sawyer`, the introduction the Adventurer's Guide hands out and Marn settles. `Meet_The_Sawyer` (the introduction), `Timber_Rights` (chop timber, hand-cut planks, deliver; collect the Sawmill itself plus Woodcutting XP from the quest log), `First_Cut`, `Reading_The_Grain`, `Deep_In_The_Wood` (Woodcutting 20), `A_Finer_Edge` (the sawmill chain's last rung, Woodcutting 25, opens Marn's Edge and Trim Work), `Second_Bench` (a side branch paying a second mill), `Standing_Order` (the daily); then `Straight_Grain`, `Cold_Metal`, `The_Fitting` (Marn's Edge, paying Marn's own hatchet), and `Trim_Work` (a short-cycle repeatable). Everything the mill hands over is counted as station output from the Sawmill only |
@@ -166,7 +166,7 @@ bonus) but grant no skill XP and roll no item stats.
 | `Server/Item/Items/RPG_Armor_Disenchanter_{Head,Chest,Hands,Legs}.json`, `RPG_Weapon_Spellbook_Grimoire_Disenchanter.json` | The disenchanter's kit and the Disenchanter's Grimoire (SHARED ids with RPG Stations' own), each adding Enchanting luck and Enchanting XP to the jar item |
 | `Server/Item/Items/MMO_Weapon_Spellbook_Grimoire_Orrin.json` | Orrin's Grimoire, the Uncommon spellbook his own questline ends with |
 | `Server/RpgStations/ProtectLists/Mmo_Disenchanting_Tables_Earned.json` | Keeps Orrin's Grimoire off both tables, beside RPG Stations' own list |
-| `Server/NPC/Roles/Passive/Mmo_Enchanter.json`, `Server/ZiggfreedCommon/NpcPlacements/Mmo_Enchanter_Temple.json`, `Server/ZiggfreedCommon/Dialogues/MMOSkillTree/Mmo_Enchanter.json` | Enchanter Orrin: an Outlander priest with a grimoire in hand, where he stands in the Forgotten Temple (beside Sawyer Marn, on the merchant's marker), and his conversation (46 screens) |
+| `Server/NPC/Roles/Passive/Mmo_Enchanter.json`, `Server/ZiggfreedCommon/NpcPlacements/Mmo_Enchanter_Temple.json`, `Server/ZiggfreedCommon/Dialogues/MMOSkillTree/Mmo_Enchanter.json` | Enchanting Trainer Orrin: an Outlander priest with a grimoire in hand, where he stands in the Forgotten Temple (beside Woodcutting Trainer Marn, on the merchant's marker), and his conversation (46 screens) |
 | `Server/ZiggfreedCommon/Shops/MMOSkillTree/Mmo_Enchanter.json`, `Server/ZiggfreedCommon/ShopEntries/MMOSkillTree/Mmo_Enchanter_Offer_{Wand,Blowgun}.json` | Orrin's Shelf, the storefront his conversation opens once The Lesser Table is claimed (in the Forgotten Temple only, and gone with the stations feature), and its two offers: the game's Wooden Earth Wand and Tribal Blowgun for Essence of Life taken from the bag, the only player source of either |
 | `Server/ZiggfreedCommon/Quests/MMOSkillTree/Stations/Disenchanting/*.json` | Orrin's eighteen quests: seventeen he offers himself (Iron for the Mill hands in at Marn), plus `Meet_The_Enchanter`, the introduction the Adventurer's Guide hands out and Orrin settles |
 | `Server/ZiggfreedCommon/Achievements/MMOSkillTree/Stations/Disenchanting/*.json` | Thirty-two achievements in the Stations category's Disenchanting subcategory; Every Blade asks for a weapon of fifteen families (the tribal claws and the guns have no player source, so they are left out); the server-first First Disenchanter is a feat (no points) paying the First Disenchanter title |
@@ -175,7 +175,7 @@ bonus) but grant no skill XP and roll no item stats.
 | `Server/RpgStations/Flairs/Disenchanter.json` | The Disenchanter's Halo, on every find and both tables' unmaking beat |
 | `Server/ZiggfreedCommon/GearSets/Mmo_Woodcutters_Kit.json`, `Server/Entity/Effects/MMOSkillStationsPack/Woodcutters_Kit_Set.json` | The woodcutter's kit as a gear set (three stacking tiers) and its gold-spark look |
 | `Server/Languages/<locale>/items.lang` | Block name/description/state-dependent interaction hints, the sharpened-bar item names (`RPG_Station_Anvil.*` / `MMO_Sharpened_<Metal>_Bar.*`, held-back content's keys deliberately stay shipped), and the name/description of every item this pack ships outright: the Millwright's Hatchet, Marn's Hatchet, the woodcutter's kit (each of the four descriptions names the Woodcutter's Kit set), its Novice Cap and Orrin's Grimoire |
-| `Server/Languages/<locale>/npcs.lang` | Sawyer Marn's and Enchanter Orrin's nameplates (`Mmo_Sawyer.name`, `Mmo_Enchanter.name`, Hytale's own `npcs` namespace) |
+| `Server/Languages/<locale>/npcs.lang` | Woodcutting Trainer Marn's and Enchanting Trainer Orrin's nameplates (`Mmo_Sawyer.name`, `Mmo_Enchanter.name`, Hytale's own `npcs` namespace) |
 | `Server/Languages/<locale>/avatarCustomization.lang` | The hammer emote's display name (Hytale's own `avatarCustomization` namespace) |
 | `Server/Languages/<locale>/rpgstations.lang` | Per-key-additive overlay over RPG Stations' own file for pack-exclusive content (`station.anvil.name`/`.desc`; the Sawmill reuses RPG Stations' own shipped keys) |
 | `Server/Languages/<locale>/mmoskilltree.lang` | Every quest and bounty title and flavor line (Orrin's questline included), the sawing, milling, essence and unmaking step lines, every achievement title, description and announcement, the two server-first titles, the Stations category and its Disenchanting subcategory titles, the Sawmiller's Crown and Disenchanter's Halo names, every line of Marn's and Orrin's conversations, the name and line of Orrin's Shelf (`shop.mmo_enchanter.*`), the Woodcutter's Kit set title and tier lines (`gearset.woodcutters_kit.*`), plus `skill.smithing`/`.desc` and `skill.cooking`/`.desc` for the held-back skills |
@@ -247,7 +247,7 @@ the bundled `.lang` files need). The script is cross-platform (`pwsh ./build.ps1
 macOS/Linux). To have it also copy the zip into your Hytale `Mods/` folder, set `HYTALE_MODS_DIR`
 once to that folder (or pass `-ModsDir <path>`); without it the script just builds the zip. Start a
 server with the RPG Stations mod jar, the MMO Skill Tree mod jar, and this zip all in `Mods/`, then
-earn the Sawmill from Sawyer Marn in the Forgotten Temple through the Timber Rights quest (or
+earn the Sawmill from Woodcutting Trainer Marn in the Forgotten Temple through the Timber Rights quest (or
 `/give` it as an admin), place it, and press use.
 
 ## Author your own station

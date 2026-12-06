@@ -19,10 +19,10 @@ You need a Hytale Update 7 server with RPG Stations 1.2.0 or newer, MMO Skill Tr
 - XP for milling. Each cycle at the Sawmill pays Woodcutting and Crafting XP, and a better hatchet pays more once your Woodcutting level is high enough for it.
 - Finds from every log: Plant Fiber, Tree Bark, Tree Sap and sticks, then Essence of Life and Greater Essence of Life as your Woodcutting talents and luck climb.
 - XP for unmaking gear. Each piece you break down at a Disenchanting Table pays Enchanting and Crafting XP, and better gear pays more as your Enchanting level climbs. Your talents and the gear you wear set how fast the ritual runs.
-- Station talents. Talents in the Crafting and Enchanting trees pay at the Sawmill and the tables, in Essence of Life and finds. The techniques are talents too: take Rip Cut and the Sawmill saws more logs a cycle, wearing your hatchet faster, or Lumberyard and it works a pile of logs on its own. Techniques combine, and a pile you load stays there for everyone.
-- Sawyer Marn and Enchanter Orrin, who stand in the Forgotten Temple. With this pack the Sawmill and the tables can't be crafted: you earn them through their quests.
-- Marn, Orrin and Wright Tamsin also keep stalls in the Adventurers' Hall in the Temple Hub, where they teach abilities like Lumberjack Leap, Attunement and Rampart beside the hall's own trainers. [TO CONFIRM]
-- 30 quests between the two of them, dailies included, and 58 achievements.
+- Station talents. Talents in the Crafting and Enchanting trees pay at the Sawmill and the tables, in Essence of Life and finds. The techniques are talents too: take Rip Cut and the Sawmill saws more logs a cycle, wearing your hatchet faster, or Lumberyard and it works a pile of logs on its own. Techniques combine, and a pile you load stays there for everyone. The station talents and the techniques need this pack: without it they stay locked in the trees.
+- Woodcutting Trainer Marn and Enchanting Trainer Orrin, who stand in the Forgotten Temple. With this pack the Sawmill and the tables can't be crafted: you earn them through their quests.
+- Marn, Orrin and Building Trainer Tamsin also keep stalls in the Adventurers' Hall in the Temple Hub. Marn trains Woodcutting, Orrin Enchanting and Tamsin Crafting and Building, with their abilities, talents and tasks, and the hall's own trainers send you to them.
+- 30 quests between Marn and Orrin, dailies included, and 58 achievements.
 - Three hatchets. The Sawmiller's Hatchet is a rare find at the mill, about 1 in 3,000 cycles, and luck makes it come sooner. The Millwright's Hatchet is yours after milling 150,000 pieces of lumber, and Marn's own ends a short questline of his.
 - A woodcutter's kit and a disenchanter's kit, four pieces each, that do more when worn as a set. Orrin's Grimoire speeds up the ritual, and both grimoires need Arcane 40 to hold. The pack's gear and tools ask for their skill level.
 - Pull the Sawmiller's Hatchet or the Disenchanter's Grimoire and you earn a gold crown over your finds. The first player on the server to do it gets a title too.
@@ -31,11 +31,11 @@ You need a Hytale Update 7 server with RPG Stations 1.2.0 or newer, MMO Skill Tr
 
 ## How it works
 
-1. Ask the Adventurer's Guide about the one with the hatchet. That's Sawyer Marn, in the Forgotten Temple.
+1. Ask the Adventurer's Guide about the one with the hatchet. That's Woodcutting Trainer Marn, in the Forgotten Temple.
 2. Do his first job, Timber Rights: chop timber, cut planks at a Builder's Workbench and bring him a share. Collect the Sawmill from your quest log and place it.
 3. Hold logs and press F to load up to 100. Hold a hatchet and press F again to start milling. Crouch as you press F to pick which cut you want.
 4. Walk off, take a hit or run out of logs and the session ends with a summary. Anything left in the bench comes back to you.
-5. Ask the guide, or Marn, about the one with the book. That's Enchanter Orrin. Bring him Iron Ingots and Essence of Life and he builds you a Disenchanting Table.
+5. Ask the guide, or Marn, about the one with the book. That's Enchanting Trainer Orrin. Bring him Iron Ingots and Essence of Life and he builds you a Disenchanting Table.
 6. Hold a piece of gear and press F to set it on the table, then press F again to start. When it comes apart you get its salvage, Essence of Life and sometimes a find. Orrin's later quests give you the Greater Disenchanting Table, which takes three pieces.
 
 ## For server owners
