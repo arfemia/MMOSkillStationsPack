@@ -1,5 +1,6 @@
 # Skill-Stationen-Pack - Anzeigenamen von Säger Marn und Verzauberer Orrin.
 # Das Spiel stellt dem Dateinamen die Schlüssel voran, also wird jeder Schlüssel als npcs.<key> geladen.
 
-Mmo_Sawyer.name = Säger Marn
-Mmo_Enchanter.name = Verzauberer Orrin
+Mmo_Sawyer.name = Holzfällertrainer Marn
+Mmo_Enchanter.name = Verzauberungstrainer Orrin
+Mmo_Wright.name = Bautrainerin Tamsin

@@ -6,12 +6,14 @@ gearset.woodcutters_kit.title = Conjunto del Leñador
 gearset.woodcutters_kit.tier_pieces = Dos piezas puestas: un poco más de cada tronco.
 gearset.woodcutters_kit.tier_armor = El conjunto completo: más de cada tronco, y chispas doradas que te siguen al salir del aserradero.
 gearset.woodcutters_kit.tier_held = El conjunto completo, con el Hacha de Marn o una que te dio el aserradero en la mano: lo mejor que paga el oficio.
+gearset.woodcutters_kit.tier_pieces_hatchet = Con dos piezas puestas y un hacha en la mano: un poco más de suerte con cada tronco.
+gearset.woodcutters_kit.tier_armor_hatchet = Con el conjunto completo y un hacha en la mano: más suerte con cada tronco.
 gearset.woodcutters_kit.badge_pieces = Conjunto del Leñador: Dos Piezas
 gearset.woodcutters_kit.badge_armor = Conjunto del Leñador: Completo
 gearset.woodcutters_kit.badge_held = Conjunto del Leñador: Completo, Hacha en Mano
 
 quest.meet_the_sawyer.title = Una Palabra con Marn
-quest.meet_the_sawyer.flavor = Hay un aserrador trabajando al otro lado del rellano, y lleva más tiempo aquí que yo. Cruza y saluda.
+quest.meet_the_sawyer.flavor = Hay un aserrador trabajando en el rellano del templo, y lleva más tiempo aquí abajo que yo. Toma el Camino al Templo desde la Explanada y salúdalo.
 quest.timber_rights.title = Derecho de Tala
 quest.timber_rights.flavor = Tengo un Aserradero disponible, y no se lo entrego a cualquiera. Primero córtame tablones a mano, para que sepas lo que cuestan. Luego el aserradero es tuyo.
 quest.first_cut.title = Primer Corte
@@ -50,7 +52,7 @@ quest.bounty_essence_run.flavor = Los alquimistas quieren Esencia de Vida recié
 quest.bounty_mill_marathon.title = El Turno Largo
 quest.bounty_mill_marathon.flavor = Una semana en el Aserradero, y el tablón cuenta cada tronco. Ten una buena pila junto a la sierra.
 quest.meet_the_enchanter.title = Unas Palabras con Orrin
-quest.meet_the_enchanter.flavor = Junto a Marn hay un sacerdote con túnica de Outlander, y tiene un libro y una mesa que nadie más quiere tocar. Dice que abandonó el culto. Ve a saludarlo.
+quest.meet_the_enchanter.flavor = Junto a Marn, en el rellano del templo, hay un sacerdote con túnica de Forastero, con un libro y una mesa que nadie más quiere tocar. Dice que abandonó el culto. Toma el Camino al Templo y salúdalo.
 quest.the_lesser_table.title = La Mesa Menor
 quest.the_lesser_table.flavor = Guardo el armazón de una Mesa de Desencantamiento y nada con que terminarla. Tráeme Lingotes de Hierro y Esencia de Vida. Ya ha estado ociosa bastante tiempo.
 quest.first_unmaking.title = El Primer Deshacer
@@ -126,6 +128,8 @@ ui.quest.tag.stations = Estaciones
 ui.quest.tag.disenchanting_table = Mesa de Desencantamiento
 ui.quest.tag.disenchanting_table_greater = Gran Mesa de Desencantamiento
 flair.sawmiller.name = Corona del Aserrador
+flair.joiners_mark.name = Marca del carpintero
+flair.rune_etcher.name = Brillo del grabador de runas
 
 achievement.sawmill_first_log.title = Primer Tronco
 achievement.sawmill_first_log.desc = Ejecuta tu primer tronco a través de un Aserradero.
@@ -163,13 +167,13 @@ title.first_sawmiller.name = Primer Aserrador
 title.first_sawmiller.flavor = Sacó de un aserradero la primera Hacha del Aserrador del servidor.
 title.first_sawmiller.display = {0}, Primer Aserrador
 achievement.sawmill_standing_account.title = Cuenta Permanente
-achievement.sawmill_standing_account.desc = Cumple {0} veces el pedido permanente del Aserrador Marn.
+achievement.sawmill_standing_account.desc = Cumple {0} veces el pedido permanente del Entrenador de Tala Marn.
 achievement.sawmill_master_sawyer.title = Maestro Aserrador
-achievement.sawmill_master_sawyer.desc = Termina los trabajos de aserradero del Aserrador Marn.
+achievement.sawmill_master_sawyer.desc = Termina los trabajos de aserradero del Entrenador de Tala Marn.
 achievement.sawmill_trim_account.title = Cuenta de Adorno
-achievement.sawmill_trim_account.desc = Cumple {0} veces el pedido de adorno del Aserrador Marn.
+achievement.sawmill_trim_account.desc = Cumple {0} veces el pedido de adorno del Entrenador de Tala Marn.
 achievement.sawmill_marns_own.title = De Marn
-achievement.sawmill_marns_own.desc = Trae a Sawyer Marn los componentes de un hacha, desde el asta hasta la cabeza, y deja que la ajuste.
+achievement.sawmill_marns_own.desc = Trae al Entrenador de Tala Marn los componentes de un hacha, desde el asta hasta la cabeza, y deja que la ajuste.
 
 achievement.announce.sawmill_shift_t3.title = Peón de Aserradero
 achievement.announce.sawmill_lumber_t3.title = Todo el Patio
@@ -207,7 +211,7 @@ achievement.disenchanting_voidheart_t2.title = Aún Late
 achievement.disenchanting_voidheart_t3.title = Guardián del Corazón
 achievement.disenchanting_voidheart.desc = Encuentra {0} {0, plural, one {Corazón del Vacío} other {Corazones del Vacío}} en una Mesa de Desencantamiento.
 achievement.disenchanting_every_blade.title = Todas las Hojas
-achievement.disenchanting_every_blade.desc = Deshaz un arma de cada familia en una Mesa de Desencantamiento, del hacha a la varita. El Encantador Orrin vende la varita y la cerbatana.
+achievement.disenchanting_every_blade.desc = Deshaz un arma de cada familia en una Mesa de Desencantamiento, del hacha a la varita. El Entrenador de Encantamiento Orrin vende la varita y la cerbatana.
 achievement.disenchanting_every_slot.title = De la Cabeza a los Pies
 achievement.disenchanting_every_slot.desc = Deshaz piezas de cabeza, pecho, manos y piernas en una Mesa de Desencantamiento, {0} de cada.
 achievement.disenchanting_tools.title = Herramientas al Suelo
@@ -226,15 +230,15 @@ title.first_disenchanter.name = Primer Desencantador
 title.first_disenchanter.flavor = Sacó de una mesa el primer Grimorio del Desencantador del servidor.
 title.first_disenchanter.display = {0}, Primer Desencantador
 achievement.disenchanting_rites_account.title = Ritos Cumplidos
-achievement.disenchanting_rites_account.desc = Cumple {0} veces los ritos del deshacer del Encantador Orrin.
+achievement.disenchanting_rites_account.desc = Cumple {0} veces los ritos del deshacer del Entrenador de Encantamiento Orrin.
 achievement.disenchanting_threads_account.title = Cuenta de Hilos
-achievement.disenchanting_threads_account.desc = Completa {0} veces el encargo de hilos sueltos del Encantador Orrin.
+achievement.disenchanting_threads_account.desc = Completa {0} veces el encargo de hilos sueltos del Entrenador de Encantamiento Orrin.
 achievement.disenchanting_weekly_account.title = Semanas Deshechas
-achievement.disenchanting_weekly_account.desc = Termina {0} veces la semana de deshacer del Encantador Orrin.
+achievement.disenchanting_weekly_account.desc = Termina {0} veces la semana de deshacer del Entrenador de Encantamiento Orrin.
 achievement.disenchanting_master.title = Maestro Desencantador
-achievement.disenchanting_master.desc = Completa los trabajos del Encantador Orrin hasta llegar a la gran mesa.
+achievement.disenchanting_master.desc = Completa los trabajos del Entrenador de Encantamiento Orrin hasta llegar a la gran mesa.
 achievement.disenchanting_orrins_own.title = De Orrin
-achievement.disenchanting_orrins_own.desc = Llévale al Encantador Orrin un Corazón del Vacío y recibe su grimorio.
+achievement.disenchanting_orrins_own.desc = Llévale al Entrenador de Encantamiento Orrin un Corazón del Vacío y recibe su grimorio.
 achievement.announce.disenchanting_unmade_t3.title = ¡Un Cofre Vaciado!
 achievement.announce.disenchanting_unmade_t9.title = ¡Deshacedor!
 achievement.announce.disenchanting_essence_t3.title = ¡Un Barril Lleno!
@@ -298,7 +302,7 @@ dialogue.mmo_enchanter.voidheart_offer.opt.accept = Te traeré un Corazón del V
 dialogue.mmo_enchanter.voidheart_brief.text = La <b>gran mesa</b>, hasta que tus manos estén seguras. Después, un <b>Corazón del Vacío</b>, de dondequiera que puedas sacarlo. Tómate tu tiempo. El libro ha esperado más que tú.
 dialogue.mmo_enchanter.voidheart_ready.text = Un <b>Corazón del Vacío</b>. Dámelo. Sí. Aún late, a su manera.\nEste es mi propio grimorio, escrito antes de marcharme y reescrito desde entonces. Es un libro menor que el que da la mesa, y lo sé. Lanza hechizos, y en la mano acelera el rito y hace que los hallazgos de la mesa lleguen algo más a menudo. <color is="#ffd97a">Grimorio de Orrin</color>. Es tuyo.
 dialogue.mmo_enchanter.voidheart_ready.opt.turnin = Aquí tienes el corazón.
-dialogue.mmo_enchanter.iron_offer.text = Al aserrador siempre le falta hierro, y se lo dice a cualquiera que lo oiga.\nDeshaz unas cuantas <b>hachas de hierro</b> en la mesa; las gastadas servirán. Lleva el <b>mineral de hierro</b> que devuelvan al <color is="#ffd97a">Aserrador Marn</color>, ahí a mi lado. Él te lo pagará, y yo no tendré que escucharlo.
+dialogue.mmo_enchanter.iron_offer.text = Al aserrador siempre le falta hierro, y se lo dice a cualquiera que lo oiga.\nDeshaz unas cuantas <b>hachas de hierro</b> en la mesa; las gastadas servirán. Lleva el <b>mineral de hierro</b> que devuelvan al <color is="#ffd97a">Entrenador de Tala Marn</color>, ahí a mi lado. Él te lo pagará, y yo no tendré que escucharlo.
 dialogue.mmo_enchanter.iron_offer.opt.accept = Le llevaré el hierro a Marn.
 dialogue.mmo_enchanter.second_offer.text = Una mesa no te sirve de nada si está en el otro extremo del mundo. Una segunda puede alzarse allí donde trabajes.\nDeshaz un montón de equipo en la tuya, tráeme <b>Esencia de Vida</b> de ese trabajo y la construiré.
 dialogue.mmo_enchanter.second_offer.opt.accept = Pasaré las piezas por la mesa.
@@ -344,13 +348,16 @@ dialogue.mmo_enchanter.opt.grimoire = ¿Da la mesa algo raro?
 dialogue.mmo_enchanter.opt.kit = ¿De dónde sale el conjunto?
 dialogue.mmo_enchanter.opt.why = ¿Por qué dejaste el culto?
 dialogue.mmo_enchanter.opt.nothing = Nada por ahora.
+dialogue.mmo_trainer_sawyer.greet.text = Has encontrado mi otro mostrador, entonces. En el rellano vi madera. Aquí arriba enseño para qué sirve un hacha cuando no hay tronco delante.\nNada de eso cuesta nada cuando tu <b>Tala</b> es lo bastante alta. Vuelve a medida que suba.
+dialogue.mmo_trainer_enchanter.greet.text = Los Kweebec me guardan un mostrador junto a su entrenador de magia. Aquí enseño <b>Encantamiento</b>: qué guarda una pieza de equipo y cómo sacarlo con tus propias manos.\nLo que enseño es tuyo gratis cuando tu nivel llega.
+dialogue.mmo_trainer_wright.greet.text = Si lo fabricas en una estación o lo levantas como muro, lo enseño yo. <b>Fabricación</b> y <b>Construcción</b>, las dos.\nNada de eso te cuesta nada cuando tu nivel llega. Vuelve cada vez que suba una habilidad.
 shop.mmo_enchanter.title = Estante de Orrin
 shop.mmo_enchanter.desc = Nadie más vende varitas ni cerbatanas, así que Orrin guarda unas cuantas para la mesa.
 dialogue.mmo_sawyer.opt.enchanter_who = ¿Quién es el sacerdote que tienes al lado?
 dialogue.mmo_sawyer.enchanter_intro.text = ¿Ese? Un Outlander, por la túnica, y un Kweebec aprende a vigilar a esos. Todavía no se ha liado a golpes con nadie. Dice que se llama Orrin. Tiene ahí una mesa que desmonta el equipo y te devuelve los materiales, y lleva tiempo buscando a alguien que la use.\nAnda, ve a saludarlo. Dile que vas de mi parte. Eso sí, habla como un libro.
 dialogue.mmo_sawyer.enchanter_intro.opt.accept = Iré a verlo.
 dialogue.mmo_sawyer.enchanter_intro.opt.back = Quizá más tarde.
-dialogue.mmo_sawyer.enchanter_brief.text = Es el que está a mi lado con un libro en la mano. <color is="#ffd97a">Encantador Orrin</color>. Salúdalo y él se encargará del resto de la charla.
+dialogue.mmo_sawyer.enchanter_brief.text = Es el que está a mi lado con un libro en la mano. <color is="#ffd97a">Entrenador de Encantamiento Orrin</color>. Salúdalo y él se encargará del resto de la charla.
 
 dialogue.mmo_sawyer.first_words.text = Hm. Callosidades en las palmas y corteza en las botas. Servirás.\nMe llamo Marn. Yo asierro madera. Un Kweebec en un aserradero, ya lo sé. Alguien la va a cortar de todos modos. Mejor que sea alguien que sabe lo que hay dentro. Aquí abajo, en el <color is="#ffd97a">Templo Olvidado</color>, todo es piedra y no hay árboles, así que un aserrador es algo raro, y mantengo un aserradero o dos para quien pueda alimentar uno. Saluda y hablaremos.
 dialogue.mmo_sawyer.first_words.opt.hail = Hola, Marn.
@@ -416,3 +423,14 @@ dialogue.mmo_sawyer.opt.nothing = Nada por ahora.
 # ---- Nombres de las subcategorías de logros ----
 achievement.category.stations.sawmill = Aserradero
 achievement.category.stations.disenchanting = Desencantamiento
+effect.second_shift = Segundo turno
+stations.form.xp.title = XP de estaciones
+stations.form.xp.desc = La XP de habilidad que paga cada estación por un ciclo terminado, y la escala que la sube con una herramienta o pieza mejor.
+stations.form.xp.heading.rows = XP por ciclo
+stations.form.xp.note.rows = Lo que paga una estación cada vez que termina un ciclo, antes de la escala de abajo.
+stations.form.xp.rows = Filas de XP
+stations.form.xp.rows.hint = Una fila por cada habilidad que paga la estación, escrita como la habilidad, un signo igual y la XP, separadas por comas (WOODCUTTING=30, CRAFTING=15). Cambia una cantidad, o quita una fila para que deje de pagar esa habilidad. No se puede añadir una habilidad que el pack no paga aquí. Restablecer vuelve al pack.
+stations.form.xp.heading.ladder = Escala de XP
+stations.form.xp.note.ladder = Una herramienta o pieza mejor multiplica todas las filas de arriba cuando el nivel del trabajador es lo bastante alto.
+stations.form.xp.ladder = Umbrales de la escala de XP
+stations.form.xp.ladder.hint = Cada peldaño es un umbral, un signo igual y el múltiplo que da, separados por comas (11=1.5, 22=2). El umbral es la puntuación de la herramienta o pieza, y cada peldaño conserva el nivel que pide al trabajador. Restablecer vuelve al pack.

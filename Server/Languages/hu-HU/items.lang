@@ -25,20 +25,22 @@ MMO_Sharpened_Thorium_Bar.description = Az üllőn élezett tórium rúd, kész 
 MMO_Tool_Hatchet_Millwright.name = Malomműves Fejszéje
 MMO_Tool_Hatchet_Millwright.description = A Favágó Szetthez számít. A Fűrészmalom annak adja, aki elég sokáig eteti a fűrészt.\n\n<i>Egy onyxium fejsze, simára kopott egy életnyi deszkától.</i>
 MMO_Tool_Hatchet_Marn.name = Marn Fejszéje
-MMO_Tool_Hatchet_Marn.description = A Favágó Szetthez számít.\n\n<i>Kobalt egyenes nyélen, Életesszenciában edzve, és Fűrészmalmos Marn egyetlen pár kézhez illesztette. Úgy vág, mint az övé.</i>
+MMO_Tool_Hatchet_Marn.description = A Favágó Szetthez számít.\n\n<i>Kobalt egyenes nyélen, Életesszenciában edzve, és Favágásmester Marn egyetlen pár kézhez illesztette. Úgy vág, mint az övé.</i>
 MMO_Armor_Woodcutter_Head.name = Favágó Sapka
-MMO_Armor_Woodcutter_Head.description = A Favágó Szett része: két darab rajtad, és a szett már kezdi meghozni a hasznát. Fűrészmalmos Marn egy jó napi díszítő munkáért adja ki.\n\n<i>Puha bőrsapka, amely nem engedi a fűrészport a fűrészmalmos szemébe.</i>
+MMO_Armor_Woodcutter_Head.description = A Favágó Szett része: két darab rajtad, és a szett már kezdi meghozni a hasznát. Favágásmester Marn egy jó napi díszítő munkáért adja ki.\n\n<i>Puha bőrsapka, amely nem engedi a fűrészport a fűrészmalmos szemébe.</i>
 
 MMO_Armor_Woodcutter_Chest.name = Favágó Mellény
-MMO_Armor_Woodcutter_Chest.description = A Favágó Szett része, és ettől a darabtól válik meg Fűrészmalmos Marn a legnehezebben.\n\n<i>Puha bőrmellény, rövidre vágott ujjal, hogy át lehessen nyúlni a rönk fölött.</i>
+MMO_Armor_Woodcutter_Chest.description = A Favágó Szett része, és ettől a darabtól válik meg Favágásmester Marn a legnehezebben.\n\n<i>Puha bőrmellény, rövidre vágott ujjal, hogy át lehessen nyúlni a rönk fölött.</i>
 
 MMO_Armor_Woodcutter_Hands.name = Favágó Kesztyű
 MMO_Armor_Woodcutter_Hands.description = A Favágó Szett része: mind a négy darab rajtad, kezedben Marn Fejszéjével vagy egy fejszével, amit a malom adott, ennél jobb nincs. A díszítő munkáért jár, egy-egy jó nap után.\n\n<i>Puha bőrkesztyű, ott kopott vékonyra, ahol a nyél fekszik.</i>
 
 MMO_Armor_Woodcutter_Legs.name = Favágó Nadrág
-MMO_Armor_Woodcutter_Legs.description = A Favágó Szett része: mind a négy darab rajtad, és aranyszikrák kísérnek el a malomtól. Fűrészmalmos Marn akkor adja ki, ha tiszta a vágás.\n\n<i>Puha bőrnadrág, a térdén foltozva, mert sokat térdelt a rönk mellett.</i>
+MMO_Armor_Woodcutter_Legs.description = A Favágó Szett része: mind a négy darab rajtad, és aranyszikrák kísérnek el a malomtól. Favágásmester Marn akkor adja ki, ha tiszta a vágás.\n\n<i>Puha bőrnadrág, a térdén foltozva, mert sokat térdelt a rönk mellett.</i>
 
 MMO_Armor_Woodcutter_Novice_Head.name = Favágó Tanulólegény Sapka
-MMO_Armor_Woodcutter_Novice_Head.description = Nem része a Favágó Szettnek: az igazi szett bőrből van, és darabonként jön.\n\n<i>Egyszerű fa sapka, Fűrészmalmos Marn ajándéka egy új fűrészmalmosnak.</i>
+MMO_Armor_Woodcutter_Novice_Head.description = Nem része a Favágó Szettnek: az igazi szett bőrből van, és darabonként jön.\n\n<i>Egyszerű fa sapka, Favágásmester Marn ajándéka egy új fűrészmalmosnak.</i>
 MMO_Weapon_Spellbook_Grimoire_Orrin.name = Orrin Grimoárja
-MMO_Weapon_Spellbook_Grimoire_Orrin.description = Úgy varázsol, mint bármelyik grimoár. Kézben, egy Enchantbontó Asztalnál gyorsítja a rituálét, és kicsit gyakrabban hoz leletet. Az asztalok nem fogadják el.\n\n<i>Enchantoló Orrin a kultuszból hozta magával, és azóta is újraírja.</i>
+MMO_Weapon_Spellbook_Grimoire_Orrin.description = Úgy varázsol, mint bármelyik grimoár. Kézben, egy Enchantbontó Asztalnál gyorsítja a rituálét, és kicsit gyakrabban hoz leletet. Az asztalok nem fogadják el.\n\n<i>Enchantolásmester Orrin a kultuszból hozta magával, és azóta is újraírja.</i>
+MMO_Tool_Salvagers_Kit.name = Bontó Készlet
+MMO_Tool_Salvagers_Kit.description = Használd, hogy egy felszerelést ott bonts szét, ahol állsz. Csak az tudja, akinek megvan a Terepi bontás tehetsége.

@@ -1,5 +1,6 @@
 # MMOSkillStationsPack - Nome de exibição de Sawyer Marn.
 # Hytale's I18nModule prepends the filename, so each key loads as npcs.<key>
 
-Mmo_Sawyer.name = Serrador Marn
-Mmo_Enchanter.name = Encantador Orrin
+Mmo_Sawyer.name = Treinador de Lenhador Marn
+Mmo_Enchanter.name = Treinador de Encantamento Orrin
+Mmo_Wright.name = Treinadora de Construção Tamsin

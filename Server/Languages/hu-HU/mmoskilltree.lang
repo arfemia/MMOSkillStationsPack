@@ -4,7 +4,7 @@ skill.cooking = Főzés
 skill.cooking.desc = Készítsd el és főzd meg az ételeket munkaállomásokon, hogy tapasztalatot szerezz
 
 quest.meet_the_sawyer.title = Egy Szó Marnnál
-quest.meet_the_sawyer.flavor = A pihenő túloldalán egy fűrészmalmos dolgozik, már régebben van itt, mint én. Menj át, és köszönjél.
+quest.meet_the_sawyer.flavor = A templom pihenőjén egy fűrészmalmos dolgozik, és régebben van idelent, mint én. Menj át a Csarnokból az Úton a Templomhoz, és köszönj neki.
 quest.timber_rights.title = Favágási Jog
 quest.timber_rights.flavor = Van egy gazdátlan Fűrészmalmom, és nem adom oda akárkinek. Előbb vágj nekem deszkát kézzel, hogy tudd, mibe kerül. Aztán a malom a tiéd.
 quest.first_cut.title = Az Első Vágás
@@ -43,7 +43,7 @@ quest.bounty_essence_run.flavor = Az alkimisták Életesszenciát akarnak, egyen
 quest.bounty_mill_marathon.title = Az Utolsó Műsak
 quest.bounty_mill_marathon.flavor = Egy hét a Fűrészmalomnál, és a tábla minden rönköt számol. Tarts egy nagy rakást a fűrész mellett.
 quest.meet_the_enchanter.title = Pár Szó Orrinnal
-quest.meet_the_enchanter.flavor = Marn mellett áll egy pap Outlander-ruhában, egy könyvvel meg egy asztallal, amihez senki más nem nyúl. Azt mondja, otthagyta a kultuszt. Menj, köszönj neki.
+quest.meet_the_enchanter.flavor = Marn mellett áll a templom pihenőjén egy pap Outlander-ruhában, egy könyvvel meg egy asztallal, amihez senki más nem nyúl. Azt mondja, otthagyta a kultuszt. Menj az Úton a Templomhoz, és köszönj neki.
 quest.the_lesser_table.title = A Kisebb Asztal
 quest.the_lesser_table.flavor = Őrzök egy keretet egy Enchantbontó Asztalhoz, de nincs mivel befejeznem. Hozz nekem Vasrudakat és Életesszenciát. Elég régóta áll már tétlenül.
 quest.first_unmaking.title = Az Első Szétbontás
@@ -119,11 +119,15 @@ ui.quest.tag.stations = Állomások
 ui.quest.tag.disenchanting_table = Enchantbontó Asztal
 ui.quest.tag.disenchanting_table_greater = Nagy Enchantbontó Asztal
 flair.sawmiller.name = Fűrészmalmos Korona
+flair.joiners_mark.name = Asztalos jele
+flair.rune_etcher.name = A Rúnamaró Fénye
 
 gearset.woodcutters_kit.title = Favágó Szett
 gearset.woodcutters_kit.tier_pieces = Két darab rajtad: egy kicsivel több minden rönkből.
 gearset.woodcutters_kit.tier_armor = A teljes szett: több minden rönkből, és aranyszikrák, amelyek a malomtól is elkísérnek.
 gearset.woodcutters_kit.tier_held = A teljes szett, kezedben Marn Fejszéjével vagy egy fejszével, amit a malom adott: ennél jobbat nem ad a mesterség.
+gearset.woodcutters_kit.tier_pieces_hatchet = Két darab rajtad és fejsze a kezedben: egy kicsit több szerencse minden rönkhöz.
+gearset.woodcutters_kit.tier_armor_hatchet = A teljes szett és fejsze a kezedben: több szerencse minden rönkhöz.
 gearset.woodcutters_kit.badge_pieces = Favágó Szett: Két Darab
 gearset.woodcutters_kit.badge_armor = Favágó Szett: Teljes
 gearset.woodcutters_kit.badge_held = Favágó Szett: Teljes, Fejsze a Kézben
@@ -164,13 +168,13 @@ title.first_sawmiller.name = Az Első Fűrészmalmos
 title.first_sawmiller.flavor = Kihúzta a szerver első Fűrészmalmi baltáját egy malomból.
 title.first_sawmiller.display = {0}, az Első Fűrészmalmos
 achievement.sawmill_standing_account.title = Állandó Megbízás
-achievement.sawmill_standing_account.desc = Teljesítsd Fűrészmalmos Marn állandó megrendelését {0} alkalommal.
+achievement.sawmill_standing_account.desc = Teljesítsd Favágásmester Marn állandó megrendelését {0} alkalommal.
 achievement.sawmill_master_sawyer.title = Mester Fűrészmalmos
-achievement.sawmill_master_sawyer.desc = Végezd el Fűrészmalmos Marn fűrészmalmi munkáit.
+achievement.sawmill_master_sawyer.desc = Végezd el Favágásmester Marn fűrészmalmi munkáit.
 achievement.sawmill_trim_account.title = Díszítő Megbízás
-achievement.sawmill_trim_account.desc = Teljesítsd Fűrészmalmos Marn díszítőmegrendelését {0} alkalommal.
+achievement.sawmill_trim_account.desc = Teljesítsd Favágásmester Marn díszítőmegrendelését {0} alkalommal.
 achievement.sawmill_marns_own.title = Marni
-achievement.sawmill_marns_own.desc = Hozd Marn malmozónak egy fejsze anyagait, nyéltől végéig, és hagyd összeillészteni.
+achievement.sawmill_marns_own.desc = Hozd el Favágásmester Marnnak egy fejsze anyagait, nyéltől fejig, és hagyd összeillészteni.
 
 achievement.announce.sawmill_shift_t3.title = Malmász!
 achievement.announce.sawmill_lumber_t3.title = Az Egész Udvar!
@@ -208,7 +212,7 @@ achievement.disenchanting_voidheart_t2.title = Még Dobog
 achievement.disenchanting_voidheart_t3.title = Szívőrző
 achievement.disenchanting_voidheart.desc = Találj {0} {0, plural, one {Ürességszívet} other {Ürességszívet}} egy Enchantbontó Asztalnál.
 achievement.disenchanting_every_blade.title = Minden Penge
-achievement.disenchanting_every_blade.desc = Bonts szét minden fegyvercsaládból egy fegyvert egy Enchantbontó Asztalnál, a bárdtól a pálcáig. A pálcát és a fúvócsövet Enchantoló Orrin árulja.
+achievement.disenchanting_every_blade.desc = Bonts szét minden fegyvercsaládból egy fegyvert egy Enchantbontó Asztalnál, a fejszétől a pálcáig. A pálcát és a fúvócsövet Enchantolásmester Orrin árulja.
 achievement.disenchanting_every_slot.title = Tetőtől Talpig
 achievement.disenchanting_every_slot.desc = Bonts szét egy Enchantbontó Asztalnál fejre, mellre, kézre és lábra való darabokat, mindegyikből {0} darabot.
 achievement.disenchanting_tools.title = Le a Szerszámmal
@@ -227,15 +231,15 @@ title.first_disenchanter.name = Az Első Enchantbontó
 title.first_disenchanter.flavor = Előhúzta a szerver első Enchantbontó Grimoárját egy asztalból.
 title.first_disenchanter.display = {0}, az Első Enchantbontó
 achievement.disenchanting_rites_account.title = Megtartott Rítusok
-achievement.disenchanting_rites_account.desc = Tartsd meg Enchantoló Orrin szétbontási rítusait {0} alkalommal.
+achievement.disenchanting_rites_account.desc = Tartsd meg Enchantolásmester Orrin szétbontási rítusait {0} alkalommal.
 achievement.disenchanting_threads_account.title = Számon Tartott Szálak
-achievement.disenchanting_threads_account.desc = Teljesítsd Enchantoló Orrin elvarratlan szálakról szóló megbízását {0} alkalommal.
+achievement.disenchanting_threads_account.desc = Teljesítsd Enchantolásmester Orrin elvarratlan szálakról szóló megbízását {0} alkalommal.
 achievement.disenchanting_weekly_account.title = Szétbontott Hetek
-achievement.disenchanting_weekly_account.desc = Végezd el Enchantoló Orrin egyheti szétbontását {0} alkalommal.
+achievement.disenchanting_weekly_account.desc = Végezd el Enchantolásmester Orrin egyheti szétbontását {0} alkalommal.
 achievement.disenchanting_master.title = Enchantbontó Mester
-achievement.disenchanting_master.desc = Kövesd végig Enchantoló Orrin megbízásait egészen a nagy asztalig.
+achievement.disenchanting_master.desc = Kövesd végig Enchantolásmester Orrin megbízásait egészen a Nagy Enchantbontó Asztalig.
 achievement.disenchanting_orrins_own.title = Orrin Sajátja
-achievement.disenchanting_orrins_own.desc = Vigyél Enchantoló Orrinnak egy Ürességszívet, és vedd át a grimoárját.
+achievement.disenchanting_orrins_own.desc = Vigyél Enchantolásmester Orrinnak egy Ürességszívet, és vedd át a grimoárját.
 
 achievement.announce.disenchanting_unmade_t3.title = Kiürített Láda!
 achievement.announce.disenchanting_unmade_t9.title = Szétbontó!
@@ -286,6 +290,9 @@ dialogue.mmo_enchanter.opt.how = Hogyan működik az asztal?
 dialogue.mmo_enchanter.opt.takes = Mit fogad el az asztal?
 dialogue.mmo_enchanter.opt.bench = Mi a helyzet a Roncsbontó Munkapaddal?
 dialogue.mmo_enchanter.opt.nothing = Most semmi.
+dialogue.mmo_trainer_sawyer.greet.text = Megtaláltad hát a másik pultomat. A pihenőn fát láttál. Itt fent azt tanítom, mire való a fejsze, ha nincs előtte rönk.\nEgyik sem kerül semmibe, ha a <b>Favágásod</b> elég magas. Gyere vissza, ahogy emelkedik.
+dialogue.mmo_trainer_enchanter.greet.text = A Kweebecek tartanak nekem egy pultot a varázsmesterük mellett. Itt az <b>Enchantolást</b> tanítom: mit rejt egy felszerelés, és hogyan vond ki a saját kezeddel.\nAmit tanítok, ingyen a tiéd, ha a szinted elég.
+dialogue.mmo_trainer_wright.greet.text = Ha egy állomásnál készíted, vagy falként húzod fel, én tanítom. A <b>Craftolást</b> és az <b>Építést</b> is.\nEgyik sem kerül semmibe, ha a szinted elég. Gyere vissza, valahányszor egy képesség emelkedik.
 shop.mmo_enchanter.title = Orrin Polca
 shop.mmo_enchanter.desc = Senki más nem árul pálcát vagy fúvócsövet, ezért Orrin tart néhányat az asztalhoz.
 dialogue.mmo_enchanter.greater_offer.text = Létezik egy szélesebb asztal. Egyszerre három darabot fogad, egymás után dolgozza fel őket, és mélyebbről merít, mint a tiéd.\n<b>Tóriumrudakat</b> és <b>Pókselymet</b> kíván, meg <b>Ürességesszenciát</b>, hogy felébredjen. Hozd el ezeket, és megépítem egy keret köré, amelyet régóta őrzök. Az esszencia jó felszerelésből jön ki; láttad már.
@@ -309,7 +316,7 @@ dialogue.mmo_enchanter.voidheart_offer.opt.accept = Hozok neked egy Ürességsz�
 dialogue.mmo_enchanter.voidheart_brief.text = A <b>nagy asztal</b>, amíg biztos nem lesz a kezed. Aztán egy <b>Ürességszív</b>, bárhol találod is. Ne siess. A könyv már régebb óta vár, mint te.
 dialogue.mmo_enchanter.voidheart_ready.text = Egy <b>Ürességszív</b>. Add ide. Igen. A maga módján még mindig dobog.\nEz a saját grimoárom, amelyet még a távozásom előtt írtam, és azóta újraírtam. Kisebb könyv, mint amelyet az asztal ad, és ezt tudom is. Varázsolni lehet vele, kézben gyorsítja a rítust, és kicsit gyakrabban hozza az asztal leleteit. <color is="#ffd97a">Orrin Grimoárja</color>. A tiéd.
 dialogue.mmo_enchanter.voidheart_ready.opt.turnin = Itt a szív.
-dialogue.mmo_enchanter.iron_offer.text = A fűrészmalmosnak mindig kevés a vasa, és ezt mindenkinek elmondja, aki hallja.\nBonts szét néhány <b>vasfejszét</b> az asztalnál; a kopottak is megteszik. A <b>vasércet</b>, amelyet visszaadnak, vidd el <color is="#ffd97a">Fűrészmalmos Marnnak</color>, ott mellettem. Fizet érte, nekem pedig nem kell őt hallgatnom.
+dialogue.mmo_enchanter.iron_offer.text = A fűrészmalmosnak mindig kevés a vasa, és ezt mindenkinek elmondja, aki hallja.\nBonts szét néhány <b>vasfejszét</b> az asztalnál; a kopottak is megteszik. A <b>vasércet</b>, amelyet visszaadnak, vidd el <color is="#ffd97a">Favágásmester Marnnak</color>, ott mellettem. Fizet érte, nekem pedig nem kell őt hallgatnom.
 dialogue.mmo_enchanter.iron_offer.opt.accept = Elviszem a vasat Marnnak.
 dialogue.mmo_enchanter.second_offer.text = Egy asztal semmit sem ér, ha a világ túlsó felén áll tőled. Egy második ott állhat, ahol épp dolgozol.\nBonts szét egy halom felszerelést a tiéden, hozz nekem <b>Életesszenciát</b> a munkából, és megépítem.
 dialogue.mmo_enchanter.second_offer.opt.accept = Nekilátok a daraboknak.
@@ -407,7 +414,7 @@ dialogue.mmo_sawyer.opt.enchanter_who = Ki az a pap melletted?
 dialogue.mmo_sawyer.enchanter_intro.text = Ő? Outlander, a ruhájából ítélve, és egy Kweebec megtanulja szemmel tartani az ilyeneket. Eddig még senkinek nem esett neki. Orrinnak mondja magát. Van ott egy asztala, ami szétszedi a felszerelést, és visszaadja, amiből készült, és már egy ideje keres valakit, aki használná.\nEredj át, köszönj neki. Mondd, hogy én küldtelek. Úgy beszél, mint egy könyv, csak szólok.
 dialogue.mmo_sawyer.enchanter_intro.opt.accept = Megyek, beszélek vele.
 dialogue.mmo_sawyer.enchanter_intro.opt.back = Talán később.
-dialogue.mmo_sawyer.enchanter_brief.text = Ő az, aki itt áll mellettem, könyvvel a kezében. <color is="#ffd97a">Enchantoló Orrin</color>. Köszönj neki, a beszédet aztán ő viszi.
+dialogue.mmo_sawyer.enchanter_brief.text = Ő az, aki itt áll mellettem, könyvvel a kezében. <color is="#ffd97a">Enchantolásmester Orrin</color>. Köszönj neki, a beszédet aztán ő viszi.
 dialogue.mmo_sawyer.opt.returned = Visszajöttem, amit kértél.
 dialogue.mmo_sawyer.opt.quests = Van valami, mit kellene vágni?
 dialogue.mmo_sawyer.opt.how = Hogy működik a malom?
@@ -418,3 +425,14 @@ dialogue.mmo_sawyer.opt.nothing = Egyelőre semmi.
 # ---- Teljesítmény-alkategóriák nevei ----
 achievement.category.stations.sawmill = Fűrészmalom
 achievement.category.stations.disenchanting = Enchantbontás
+effect.second_shift = Második Műszak
+stations.form.xp.title = Állomás XP
+stations.form.xp.desc = A képesség XP, amit minden állomás egy kész ciklusért fizet, és a létra, ami jobb szerszámért vagy darabért megemeli.
+stations.form.xp.heading.rows = XP ciklusonként
+stations.form.xp.note.rows = Amit egy állomás fizet minden ciklus végén, az alábbi létra előtt.
+stations.form.xp.rows = XP sorok
+stations.form.xp.rows.hint = Egy sor minden képességhez, amit az állomás fizet, így írva: a képesség, egy egyenlőségjel és az XP, vesszővel elválasztva (WOODCUTTING=30, CRAFTING=15). Változtass egy összeget, vagy hagyj ki egy sort, hogy az a képesség ne fizessen. Olyan képesség, amelyet a csomag itt nem fizet, nem adható hozzá. A visszaállítás a csomag értékére tér vissza.
+stations.form.xp.heading.ladder = XP lépcső
+stations.form.xp.note.ladder = Egy jobb szerszám vagy darab megszorozza a fenti sorokat, ha a dolgozó szintje elég magas hozzá.
+stations.form.xp.ladder = XP lépcső küszöbei
+stations.form.xp.ladder.hint = Minden küszöb egy határérték, egy egyenlőségjel és a szorzó, amit ad, vesszővel elválasztva (11=1.5, 22=2). A határérték azt mutatja, mennyire jó a szerszám vagy darab, és minden küszöb megtartja a szintet, amit a dolgozótól kér. A visszaállítás a csomag értékére tér vissza.

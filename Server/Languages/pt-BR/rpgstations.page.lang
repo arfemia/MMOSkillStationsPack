@@ -1,0 +1,5 @@
+# The station page words the Disenchanting extension adds (rpgstations.page.*).
+
+essence.title = Essência que este ritual pode pagar
+essence.next = Sorte para o próximo degrau: {0, number}. A sua: {1, number}.
+finds.title = Seus últimos achados na bancada
