@@ -5,5 +5,6 @@
 # back to the raw key text. The press-F prompt comes from the MMO jar's
 # quest-giver template, so no hint key lives here.
 
-Mmo_Sawyer.name = Segantino Marn
-Mmo_Enchanter.name = Incantatore Orrin
+Mmo_Sawyer.name = Istruttore di Woodcutting Marn
+Mmo_Enchanter.name = Istruttore di Enchanting Orrin
+Mmo_Wright.name = Istruttrice di Building Tamsin

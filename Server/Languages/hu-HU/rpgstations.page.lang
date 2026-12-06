@@ -1,0 +1,5 @@
+# The station page words the Disenchanting extension adds (rpgstations.page.*).
+
+essence.title = Esszencia, amit ez a rituálé fizethet
+essence.next = Szerencse a következő lépéshez: {0, number}. Tiéd: {1, number}.
+finds.title = Legutóbbi leleteid az asztalnál

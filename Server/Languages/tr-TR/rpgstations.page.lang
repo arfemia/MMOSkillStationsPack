@@ -1,0 +1,5 @@
+# The station page words the Disenchanting extension adds (rpgstations.page.*).
+
+essence.title = Bu ritüelin ödeyebileceği öz
+essence.next = Bir sonraki basamak için şans: {0, number}. Seninki: {1, number}.
+finds.title = Masadaki son buluntuların

@@ -7,12 +7,14 @@ gearset.woodcutters_kit.title = Kit do Cortador de Madeira
 gearset.woodcutters_kit.tier_pieces = Duas peças vestidas: um pouco mais de cada tora.
 gearset.woodcutters_kit.tier_armor = O kit completo: mais de cada tora, e fagulhas douradas que acompanham você para fora da serraria.
 gearset.woodcutters_kit.tier_held = O kit completo, com o Machado de Marn ou um que a serraria lhe deu na mão: o melhor que o ofício paga.
+gearset.woodcutters_kit.tier_pieces_hatchet = Duas peças vestidas e uma machadinha na mão: um pouco mais de sorte a cada tora.
+gearset.woodcutters_kit.tier_armor_hatchet = O kit completo e uma machadinha na mão: mais sorte a cada tora.
 gearset.woodcutters_kit.badge_pieces = Kit do Cortador de Madeira: Duas Peças
 gearset.woodcutters_kit.badge_armor = Kit do Cortador de Madeira: Completo
 gearset.woodcutters_kit.badge_held = Kit do Cortador de Madeira: Completo, Machadinha na Mão
 
 quest.meet_the_sawyer.title = Uma Conversa com Marn
-quest.meet_the_sawyer.flavor = Tem um serrador do outro lado do patamar. Está por aqui há mais tempo que eu. Vai lá, se apresenta.
+quest.meet_the_sawyer.flavor = Tem um serrador no patamar do templo, e está aqui embaixo há mais tempo que eu. Pegue o Caminho para o Templo saindo do Saguão e dê um oi.
 quest.timber_rights.title = Direito de Corte
 quest.timber_rights.flavor = Tenho uma Serraria sobrando, e não entrego para qualquer um. Primeiro corta tábuas na mão, para saber quanto elas custam. Depois a serraria é sua.
 quest.first_cut.title = Primeiro Corte
@@ -65,6 +67,8 @@ ui.quest.tag.stations = Estações
 ui.quest.tag.disenchanting_table = Bancada de Desencantamento
 ui.quest.tag.disenchanting_table_greater = Bancada de Desencantamento Maior
 flair.sawmiller.name = Coroa do Serrador
+flair.joiners_mark.name = Marca do Marceneiro
+flair.rune_etcher.name = Brilho do Gravador de Runas
 
 achievement.sawmill_first_log.title = Primeira Tora
 achievement.sawmill_first_log.desc = Processe a primeira tora em uma Serraria.
@@ -102,13 +106,13 @@ title.first_sawmiller.name = Primeiro Serrador
 title.first_sawmiller.flavor = Puxou o primeiro Machado do Serrador do servidor de uma serraria.
 title.first_sawmiller.display = {0}, Primeiro Serrador
 achievement.sawmill_standing_account.title = Conta Contínua
-achievement.sawmill_standing_account.desc = Cumpra a encomenda padrão do Serrador Marn {0} vezes.
+achievement.sawmill_standing_account.desc = Cumpra a encomenda padrão do Treinador de Lenhador Marn {0} vezes.
 achievement.sawmill_master_sawyer.title = Mestre Serrador
-achievement.sawmill_master_sawyer.desc = Conclua os trabalhos de serraria do Serrador Marn.
+achievement.sawmill_master_sawyer.desc = Conclua os trabalhos de serraria do Treinador de Lenhador Marn.
 achievement.sawmill_trim_account.title = Conta de Acabamento
-achievement.sawmill_trim_account.desc = Cumpra a encomenda de acabamento do Serrador Marn {0} vezes.
+achievement.sawmill_trim_account.desc = Cumpra a encomenda de acabamento do Treinador de Lenhador Marn {0} vezes.
 achievement.sawmill_marns_own.title = Coisa de Marn
-achievement.sawmill_marns_own.desc = Traga para Sawyer Marn os componentes de um machado, cabo até cabeça, e deixe ele encaixar.
+achievement.sawmill_marns_own.desc = Leve ao Treinador de Lenhador Marn os componentes de uma machadinha, do cabo à cabeça, e deixe que ele a encaixe.
 
 achievement.announce.sawmill_shift_t3.title = Mão de Serrador!
 achievement.announce.sawmill_lumber_t3.title = Inteira a Serraria!
@@ -184,10 +188,10 @@ dialogue.mmo_sawyer.opt.nothing = Nada por enquanto.
 dialogue.mmo_sawyer.enchanter_intro.text = Ele? Outlander, pelas vestes, e um Kweebec aprende a ficar de olho nesses. Até agora não partiu pra cima de ninguém. Diz que se chama Orrin. Tem uma bancada lá que desmonta equipamento e devolve o material, e anda querendo que alguém use.\nVai lá e dá um oi. Diz que fui eu que mandei. Só que ele fala feito livro, viu?
 dialogue.mmo_sawyer.enchanter_intro.opt.accept = Vou lá falar com ele.
 dialogue.mmo_sawyer.enchanter_intro.opt.back = Quem sabe depois.
-dialogue.mmo_sawyer.enchanter_brief.text = É esse aqui do meu lado, com um livro na mão. <color is="#ffd97a">Encantador Orrin</color>. Dá um oi que o resto da conversa fica por conta dele.
+dialogue.mmo_sawyer.enchanter_brief.text = É esse aqui do meu lado, com um livro na mão. <color is="#ffd97a">Treinador de Encantamento Orrin</color>. Dê um oi que o resto da conversa fica por conta dele.
 
 quest.meet_the_enchanter.title = Uma Palavrinha com Orrin
-quest.meet_the_enchanter.flavor = Tem um sacerdote de vestes Outlander ao lado do Marn, com um livro e uma bancada em que mais ninguém encosta. Diz que largou o culto. Vai lá dar um oi.
+quest.meet_the_enchanter.flavor = Tem um sacerdote de vestes Outlander ao lado do Marn, no patamar do templo, com um livro e uma bancada em que mais ninguém encosta. Diz que largou o culto. Pegue o Caminho para o Templo e dê um oi.
 quest.the_lesser_table.title = A Bancada Menor
 quest.the_lesser_table.flavor = Guardo a estrutura de uma Bancada de Desencantamento e nada com que terminá-la. Traga-me Lingotes de Ferro e Essência da Vida. Ela já ficou parada tempo demais.
 quest.first_unmaking.title = Primeiro Desfazimento
@@ -276,7 +280,7 @@ achievement.disenchanting_voidheart_t2.title = Ainda Bate
 achievement.disenchanting_voidheart_t3.title = Guardião do Coração
 achievement.disenchanting_voidheart.desc = Encontre {0} {0, plural, one {Coração do Vazio} other {Corações do Vazio}} numa Bancada de Desencantamento.
 achievement.disenchanting_every_blade.title = Todas as Lâminas
-achievement.disenchanting_every_blade.desc = Desfaça uma arma de cada família numa Bancada de Desencantamento, do machado à varinha. O Encantador Orrin vende a varinha e a zarabatana.
+achievement.disenchanting_every_blade.desc = Desfaça uma arma de cada família numa Bancada de Desencantamento, do machado à varinha. O Treinador de Encantamento Orrin vende a varinha e a zarabatana.
 achievement.disenchanting_every_slot.title = Da Cabeça aos Pés
 achievement.disenchanting_every_slot.desc = Desfaça peças de cabeça, peito, mãos e pernas numa Bancada de Desencantamento, {0} de cada.
 achievement.disenchanting_tools.title = Ferramentas Largadas
@@ -295,15 +299,15 @@ title.first_disenchanter.name = Primeiro Desencantador
 title.first_disenchanter.flavor = Extraiu de uma bancada o primeiro Grimório do Desencantador do servidor.
 title.first_disenchanter.display = {0}, Primeiro Desencantador
 achievement.disenchanting_rites_account.title = Ritos Cumpridos
-achievement.disenchanting_rites_account.desc = Cumpra os ritos de desfazimento do Encantador Orrin {0} vezes.
+achievement.disenchanting_rites_account.desc = Cumpra os ritos de desfazimento do Treinador de Encantamento Orrin {0} vezes.
 achievement.disenchanting_threads_account.title = Conta dos Fios
-achievement.disenchanting_threads_account.desc = Atenda à encomenda de fios soltos do Encantador Orrin {0} vezes.
+achievement.disenchanting_threads_account.desc = Atenda à encomenda de fios soltos do Treinador de Encantamento Orrin {0} vezes.
 achievement.disenchanting_weekly_account.title = Semanas Desfeitas
-achievement.disenchanting_weekly_account.desc = Conclua a semana de desfazimento do Encantador Orrin {0} vezes.
+achievement.disenchanting_weekly_account.desc = Conclua a semana de desfazimento do Treinador de Encantamento Orrin {0} vezes.
 achievement.disenchanting_master.title = Mestre Desencantador
-achievement.disenchanting_master.desc = Acompanhe os trabalhos do Encantador Orrin até a bancada maior.
+achievement.disenchanting_master.desc = Acompanhe os trabalhos do Treinador de Encantamento Orrin até a bancada maior.
 achievement.disenchanting_orrins_own.title = Coisa de Orrin
-achievement.disenchanting_orrins_own.desc = Traga um Coração do Vazio ao Encantador Orrin e receba o grimório dele.
+achievement.disenchanting_orrins_own.desc = Leve um Coração do Vazio ao Treinador de Encantamento Orrin e receba o grimório dele.
 achievement.announce.disenchanting_unmade_t3.title = Um Baú Esvaziado!
 achievement.announce.disenchanting_unmade_t9.title = Desfazedor!
 achievement.announce.disenchanting_essence_t3.title = Um Barril Cheio!
@@ -367,7 +371,7 @@ dialogue.mmo_enchanter.voidheart_offer.opt.accept = Vou trazer um Coração do V
 dialogue.mmo_enchanter.voidheart_brief.text = A <b>bancada maior</b>, até suas mãos estarem seguras. Depois, um <b>Coração do Vazio</b>, de onde quer que consiga encontrá-lo. Não tenha pressa. O livro já esperou mais do que você.
 dialogue.mmo_enchanter.voidheart_ready.text = Um <b>Coração do Vazio</b>. Entregue-o a mim. Sim. Ainda bate, à sua maneira.\nEste é o meu próprio grimório, escrito antes de eu partir e reescrito desde então. É um livro menor do que o que a bancada entrega, e eu sei disso. Ele lança feitiços e, na mão, acelera o rito e faz os achados da bancada aparecerem com um pouco mais de frequência. <color is="#ffd97a">Grimório de Orrin</color>. É seu.
 dialogue.mmo_enchanter.voidheart_ready.opt.turnin = Aqui está o coração.
-dialogue.mmo_enchanter.iron_offer.text = O serrador vive sem ferro, e diz isso a quem estiver ao alcance da voz.\nDesfaça algumas <b>machadinhas de ferro</b> na bancada; as gastas servem. O <b>minério de ferro</b> que elas devolverem, leve-o até o <color is="#ffd97a">Serrador Marn</color>, ali ao meu lado. Ele lhe pagará por isso, e eu não terei de ouvi-lo.
+dialogue.mmo_enchanter.iron_offer.text = O serrador vive sem ferro, e diz isso a quem estiver ao alcance da voz.\nDesfaça algumas <b>machadinhas de ferro</b> na bancada; as gastas servem. O <b>minério de ferro</b> que elas devolverem, leve-o até o <color is="#ffd97a">Treinador de Lenhador Marn</color>, ali ao meu lado. Ele vai lhe pagar por isso, e eu não terei de ouvi-lo.
 dialogue.mmo_enchanter.iron_offer.opt.accept = Vou levar o ferro para Marn.
 dialogue.mmo_enchanter.second_offer.text = Uma bancada de nada serve do outro lado do mundo. Uma segunda pode ficar onde quer que você trabalhe.\nDesfaça uma pilha de equipamento na sua, traga-me <b>Essência da Vida</b> do trabalho, e eu a construirei.
 dialogue.mmo_enchanter.second_offer.opt.accept = Vou passar as peças pela bancada.
@@ -413,9 +417,23 @@ dialogue.mmo_enchanter.opt.grimoire = A bancada dá alguma coisa rara?
 dialogue.mmo_enchanter.opt.kit = De onde vem o kit?
 dialogue.mmo_enchanter.opt.why = Por que você deixou o culto?
 dialogue.mmo_enchanter.opt.nothing = Nada por enquanto.
+dialogue.mmo_trainer_sawyer.greet.text = Achou meu outro balcão, então. No patamar eu vi madeira. Aqui em cima ensino para que serve uma machadinha quando não há tora na frente dela.\nNada disso custa um tostão quando seu <b>Lenhador</b> está alto o bastante. Volte conforme ele subir.
+dialogue.mmo_trainer_enchanter.greet.text = Os Kweebecs guardam um balcão para mim ao lado do treinador de magia deles. Aqui ensino <b>Encantamento</b>: o que uma peça de equipamento guarda, e como tirá-lo com as próprias mãos.\nO que ensino é seu de graça quando seu nível chega lá.
+dialogue.mmo_trainer_wright.greet.text = Se você faz numa estação ou ergue como parede, eu ensino. <b>Fabricação</b> e <b>Construção</b>, as duas.\nNada disso custa nada quando seu nível chega lá. Volte sempre que uma habilidade subir.
 shop.mmo_enchanter.title = Prateleira de Orrin
 shop.mmo_enchanter.desc = Ninguém mais vende varinha ou zarabatana, então Orrin guarda algumas para a bancada.
 
 # ---- Nomes das subcategorias de conquistas ----
 achievement.category.stations.sawmill = Serraria
 achievement.category.stations.disenchanting = Desencantamento
+effect.second_shift = Segundo Turno
+stations.form.xp.title = XP da Estação
+stations.form.xp.desc = O XP de habilidade que cada estação paga por um ciclo terminado, e a escada que o aumenta para uma ferramenta ou peça melhor.
+stations.form.xp.heading.rows = XP por ciclo
+stations.form.xp.note.rows = O que uma estação paga cada vez que um ciclo termina, antes da escada abaixo.
+stations.form.xp.rows = Linhas de XP
+stations.form.xp.rows.hint = Uma linha para cada habilidade que a estação paga, escrita como a habilidade, um sinal de igual e o XP, separadas por vírgulas (WOODCUTTING=30, CRAFTING=15). Mude um valor, ou deixe uma linha de fora para parar de pagar essa habilidade. Uma habilidade que o pacote não paga aqui não pode ser acrescentada. Redefinir volta ao do pacote.
+stations.form.xp.heading.ladder = Escada de XP
+stations.form.xp.note.ladder = Uma ferramenta ou peça melhor multiplica todas as linhas acima quando o nível do trabalhador é alto o bastante para ela.
+stations.form.xp.ladder = Pisos da escada de XP
+stations.form.xp.ladder.hint = Cada piso é um limite, um sinal de igual e o múltiplo que ele dá, separados por vírgulas (11=1.5, 22=2). O limite é a nota da ferramenta ou peça, e cada piso mantém o nível que pede do trabalhador. Redefinir volta ao do pacote.

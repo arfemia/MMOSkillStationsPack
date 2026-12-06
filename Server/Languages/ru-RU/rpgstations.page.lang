@@ -1,0 +1,5 @@
+# The station page words the Disenchanting extension adds (rpgstations.page.*).
+
+essence.title = Сколько эссенции может выплатить этот ритуал
+essence.next = Удача для следующей ступени: {0, number}. У вас: {1, number}.
+finds.title = Ваши последние находки за столом
