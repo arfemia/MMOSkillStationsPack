@@ -59,10 +59,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 8000
+          "Track": "Enchanting",
+          "Price": "Achievement_Huge",
+          "Level": 40
         }
       },
       {

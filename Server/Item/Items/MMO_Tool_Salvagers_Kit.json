@@ -1,0 +1,56 @@
+{
+  "$Comment": "The Salvager's Kit, the item Crafting's Field Salvage talent uses: a use opens the field salvage page (RPG Stations' RpgFieldSalvage), which lists the gear in the bag that the Salvage bench would take (and, with Scrapper's Reach, gear lying nearby) and breaks one piece down into the bench's own return. Settings.Requires keeps the page to a holder of the Field Salvage talent, who is told what they lack otherwise. Settings.Bonus names the one table this pack rolls on top, Mmo_Field_Salvage_Pay, which pays the talent's second rank extras and wage; with none of that talent's ranks it pays nothing, so the plain return is all a field breakdown gives. The kit is not used up.",
+  "Parent": "Tool_Repair_Kit_Crude",
+  "TranslationProperties": {
+    "Name": "items.MMO_Tool_Salvagers_Kit.name",
+    "Description": "items.MMO_Tool_Salvagers_Kit.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Tool_Repair_Kit_Iron.png",
+  "Model": "Items/Tools/Repair_Kit/Repair_Kit_Iron.blockymodel",
+  "Texture": "Items/Tools/Repair_Kit/Repair_Kit_Iron_Texture.png",
+  "Quality": "Uncommon",
+  "MaxStack": 1,
+  "Set": "Salvagers_Kit",
+  "Recipe": {
+    "TimeSeconds": 1,
+    "Input": [
+      { "ItemId": "Ingredient_Fabric_Scrap_Linen", "Quantity": 2 },
+      { "ItemId": "Ingredient_Bar_Iron", "Quantity": 2 },
+      { "ItemId": "Ingredient_Leather_Light", "Quantity": 1 }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      { "Type": "Crafting", "Categories": [ "Workbench_Tools" ], "Id": "Workbench" }
+    ]
+  },
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        {
+          "Type": "OpenCustomUI",
+          "Page": {
+            "Id": "RpgFieldSalvage",
+            "Settings": {
+              "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Field_Salvage", "Min": 1 } ] },
+              "Bonus": { "Lootables": [ "Mmo_Field_Salvage_Pay" ] }
+            }
+          }
+        }
+      ]
+    },
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "OpenCustomUI",
+          "Page": {
+            "Id": "RpgFieldSalvage",
+            "Settings": {
+              "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Field_Salvage", "Min": 1 } ] },
+              "Bonus": { "Lootables": [ "Mmo_Field_Salvage_Pay" ] }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

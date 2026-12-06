@@ -1,0 +1,5 @@
+{
+  "$Comment": "The spiral and stormbark trunks, worked as Darkwood at every station: the Sawmill takes them and saws them into Darkwood planks (and its decorative and ornate cuts), one log in, one plank out, by the game's own Darkwood recipes. Ship a file of your own to make another log millable; ship the same file name to take these back.",
+  "Match": [ "Wood_Spiral_Trunk", "Wood_Stormbark_Trunk" ],
+  "CountsAs": [ "Wood_Darkwood_Trunk" ]
+}

@@ -12,8 +12,12 @@
     "and the woodcutter's kit worn together read somewhere near a hundred and sixty-six on it, which is what the top floor here is sized against; a server or pack that grants more gathering yield is respected here without moving that ceiling. Never swap it for the mmoskilltree:station_luck aggregate: that one returns a",
     "FRACTION and would shift every floor by a factor of a hundred.",
     "",
-    "RANGES pay experience and essence drawn evenly between Amount/Count and their Max, decided once",
-    "per claim, which is what keeps two runs at the same floor from reading identically.",
+    "RANGES pay essence drawn evenly between Count and CountMax, decided once per claim, which is",
+    "what keeps two runs at the same floor from reading identically.",
+    "",
+    "XP. Every floor pays the same Woodcutting XP, a Track reward on the pack's Mmo_Station_Short_Order",
+    "row of the XP price table: minutes of play at the woodcutter's own level, so it grows with the",
+    "level by itself while luck grows the essence and the pulls. Retune it on the XP Prices screen.",
     "",
     "PULLS. Each floor's DropLists array names MMO_Station_Trim_Offcuts_T4 once per pull; listing the",
     "same id twice rolls it twice, independently, so the count of entries IS the number of pulls.",
@@ -39,11 +43,10 @@
             "Grants": {
               "Rewards": [
                 {
-                  "Kind": "Mmo_Xp",
+                  "Kind": "Track",
                   "Params": {
-                    "Skill": "WOODCUTTING",
-                    "Amount": 3200,
-                    "AmountMax": 5000
+                    "Track": "Woodcutting",
+                    "Price": "Mmo_Station_Short_Order"
                   }
                 }
               ],
@@ -65,11 +68,10 @@
             "Grants": {
               "Rewards": [
                 {
-                  "Kind": "Mmo_Xp",
+                  "Kind": "Track",
                   "Params": {
-                    "Skill": "WOODCUTTING",
-                    "Amount": 4400,
-                    "AmountMax": 6600
+                    "Track": "Woodcutting",
+                    "Price": "Mmo_Station_Short_Order"
                   }
                 }
               ],
@@ -92,11 +94,10 @@
             "Grants": {
               "Rewards": [
                 {
-                  "Kind": "Mmo_Xp",
+                  "Kind": "Track",
                   "Params": {
-                    "Skill": "WOODCUTTING",
-                    "Amount": 5400,
-                    "AmountMax": 8000
+                    "Track": "Woodcutting",
+                    "Price": "Mmo_Station_Short_Order"
                   }
                 }
               ],
@@ -120,11 +121,10 @@
             "Grants": {
               "Rewards": [
                 {
-                  "Kind": "Mmo_Xp",
+                  "Kind": "Track",
                   "Params": {
-                    "Skill": "WOODCUTTING",
-                    "Amount": 6500,
-                    "AmountMax": 9500
+                    "Track": "Woodcutting",
+                    "Price": "Mmo_Station_Short_Order"
                   }
                 }
               ],

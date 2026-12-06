@@ -69,7 +69,7 @@
       },
       {
         "Factor": "hytale:stat",
-        "Param": "MMO_Level_ENCHANTING",
+        "Param": "Level_Enchanting",
         "Min": 25
       }
     ]
@@ -104,10 +104,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 8000
+          "Track": "Enchanting",
+          "Price": "Quest_Finale",
+          "Level": 30
         }
       }
     ]

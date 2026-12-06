@@ -1,0 +1,18 @@
+{
+  "$Comment": "Heart Rite, an Enchanting talent of the Seeker (a table rite): from item level 45, the Voidheart rolls twice. Named by both Disenchanting extensions. The roll is gated on the talent's own record (ziggfreedcommon:track_pick) and on the piece's item level, and its payoff is a Lootable reward naming the two tables that already hold the Voidheart chances (Mmo_Disenchant_Voidheart_Base and Mmo_Disenchant_Voidheart, each keeping its own item level gate and chance), so the chance is never copied here and retuning those two moves this rite with them. The Voidheart lands as a find where every table find lands; the piece is unmade once by the Convert phase.",
+  "Rolls": [
+    {
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Heart_Rite", "Min": 1 },
+        { "Factor": "hytale:item_level", "Min": 45 }
+      ],
+      "Grants": {
+        "Rewards": [
+          { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Voidheart_Base", "Trigger": "Cycle" } },
+          { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Voidheart", "Trigger": "Cycle" } }
+        ]
+      }
+    }
+  ]
+}

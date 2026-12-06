@@ -4,7 +4,7 @@ skill.cooking = Cooking
 skill.cooking.desc = Prepare and cook food at work stations to gain experience
 
 quest.meet_the_sawyer.title = A Word with Marn
-quest.meet_the_sawyer.flavor = There's a sawyer working the far side of the landing, and he's been down here longer than I have. Cross over and say hello.
+quest.meet_the_sawyer.flavor = There's a sawyer working on the temple's landing, and he's been down here longer than I have. Take the Way to the Temple off the Concourse and say hello.
 quest.timber_rights.title = Timber Rights
 quest.timber_rights.flavor = I've a Sawmill going spare, and I don't hand them to just anybody. Cut me planks by hand first, so you know what they cost. Then the mill's yours.
 quest.first_cut.title = First Cut
@@ -57,6 +57,8 @@ ui.quest.tag.stations = Stations
 ui.quest.tag.disenchanting_table = Disenchanting Table
 ui.quest.tag.disenchanting_table_greater = Greater Disenchanting Table
 flair.sawmiller.name = Sawmiller's Crown
+flair.joiners_mark.name = Joiner's Mark
+flair.rune_etcher.name = Rune Etcher's Glow
 
 gearset.woodcutters_kit.title = Woodcutter's Kit
 gearset.woodcutters_kit.tier_pieces = Two pieces on: a little more from every log.
@@ -189,7 +191,7 @@ dialogue.mmo_sawyer.enchanter_intro.opt.back = Maybe later.
 dialogue.mmo_sawyer.enchanter_brief.text = He's the one at my shoulder with a book in his hand. <color is="#ffd97a">Enchanter Orrin</color>. Say hello and he'll do the rest of the talking.
 
 quest.meet_the_enchanter.title = A Word with Orrin
-quest.meet_the_enchanter.flavor = There's a priest in Outlander robes standing beside Marn, with a book and a table nobody else will touch. He walked out on the cult, he says. Go and say hello.
+quest.meet_the_enchanter.flavor = There's a priest in Outlander robes beside Marn on the temple's landing, with a book and a table nobody else will touch. He walked out on the cult, he says. Take the Way to the Temple and say hello.
 quest.the_lesser_table.title = The Lesser Table
 quest.the_lesser_table.flavor = I keep a frame for a Disenchanting Table and nothing to finish it with. Bring me Iron Ingots and Essence of Life. It has stood idle long enough.
 quest.first_unmaking.title = First Unmaking
@@ -419,6 +421,13 @@ dialogue.mmo_enchanter.opt.kit = Where does the kit come from?
 dialogue.mmo_enchanter.opt.why = Why did you leave the cult?
 dialogue.mmo_enchanter.opt.nothing = Nothing for now.
 
+# The pack's three trainers at the Adventurers' Hall's stalls (Dialogues/MMOSkillTree/Mmo_Trainer_*.json): each one's
+# greeting. The rest of a trainer's conversation is MMO Skill Tree's shared trainer lines. Marn keeps his contractions,
+# Orrin and Tamsin never use one.
+dialogue.mmo_trainer_sawyer.greet.text = Found my other counter, then. On the landing I saw timber. Up here I teach what a hatchet's for when there's no log in front of it.\nNone of it costs a thing once your <b>Woodcutting</b>'s high enough. Come back as it climbs.
+dialogue.mmo_trainer_enchanter.greet.text = The Kweebecs keep a counter for me beside their spellwright. Here I teach <b>Enchanting</b>: what a piece of gear holds, and how to draw it out with your own hands.\nWhat I teach is yours for nothing once your level is there.
+dialogue.mmo_trainer_wright.greet.text = If you make it at a station or raise it as a wall, I teach it. <b>Crafting</b> and <b>Building</b>, both.\nNone of it costs you anything once your level is there. Come back whenever a skill climbs.
+
 shop.mmo_enchanter.title = Orrin's Shelf
 shop.mmo_enchanter.desc = Nobody else sells a wand or a blowgun, so Orrin keeps a few for the table.
 
@@ -428,3 +437,15 @@ achievement.category.stations.disenchanting = Disenchanting
 
 # ---- Station talent effects (the buff bar names the Crafting tree's station talents give) ----
 effect.second_shift = Second Shift
+
+# ---- Station XP owner screen (/zigadmin) ----
+stations.form.xp.title = Station XP
+stations.form.xp.desc = The skill XP each station pays for one finished cycle, and the ladder that raises it for a better tool or piece.
+stations.form.xp.heading.rows = XP per cycle
+stations.form.xp.note.rows = What a station pays each time a cycle finishes, before the ladder below.
+stations.form.xp.rows = XP rows
+stations.form.xp.rows.hint = One row for each skill the station pays, written as the skill, an equals sign and the XP, separated by commas (WOODCUTTING=30, CRAFTING=15). Change an amount, or leave a row out to stop paying that skill. A skill the pack does not pay here cannot be added. Reset goes back to the pack.
+stations.form.xp.heading.ladder = XP ladder
+stations.form.xp.note.ladder = A better tool or piece multiplies every row above once the worker's level is high enough for it.
+stations.form.xp.ladder = XP ladder floors
+stations.form.xp.ladder.hint = Each floor is a threshold, an equals sign and the multiple it gives, separated by commas (11=1.5, 22=2). The threshold is how good the tool or piece scores, and each floor keeps the level it asks of the worker. Reset goes back to the pack.

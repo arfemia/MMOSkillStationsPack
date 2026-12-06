@@ -1,0 +1,39 @@
+{
+  "$Comment": "Masterwork Hand, a Crafting talent (the Joiner's Mill Trade choice): Marn's Hatchet and the Millwright's Hatchet open the same masterwork roll the Sawmiller's Hatchet owns (SawmillMasterworkBonus), at half its chance. Named by Extensions/SawmillProgression.json beside it. Each roll is gated on the talent's own record (ziggfreedcommon:track_pick) and on the one hatchet in the worker's hand (hytale:held_item, an exact item id), so it pays nobody else and never stacks with the Sawmiller's Hatchet, whose own roll needs its quality, level and power. The chance is that table's, halved: base 2.5 against 5, luck and the station's Crafting yield at half weight, capped at 10 against 20. The payoff is the same MMO_Station_Sawmill_Masterwork drop table (offcuts and a small chance of a Woodcutting boost token), so retune the two tables together. A Lumberyard pile settling with nobody holding the hatchet reads no tool and stays shut.",
+  "Rolls": [
+    {
+      "$Comment": "Marn's Hatchet.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Masterwork_Hand", "Min": 1 },
+        { "Factor": "hytale:held_item", "Param": "MMO_Tool_Hatchet_Marn", "Min": 1 }
+      ],
+      "Chance": {
+        "Base": 2.5,
+        "Factors": [
+          { "Factor": "hytale:stat", "Param": "GatherYield", "Weight": 0.05 },
+          { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Crafting@Sawmill", "Weight": 0.025 }
+        ],
+        "Clamp": { "Max": 10 }
+      },
+      "Grants": { "DropLists": [ "MMO_Station_Sawmill_Masterwork" ] }
+    },
+    {
+      "$Comment": "The Millwright's Hatchet.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Masterwork_Hand", "Min": 1 },
+        { "Factor": "hytale:held_item", "Param": "MMO_Tool_Hatchet_Millwright", "Min": 1 }
+      ],
+      "Chance": {
+        "Base": 2.5,
+        "Factors": [
+          { "Factor": "hytale:stat", "Param": "GatherYield", "Weight": 0.05 },
+          { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Crafting@Sawmill", "Weight": 0.025 }
+        ],
+        "Clamp": { "Max": 10 }
+      },
+      "Grants": { "DropLists": [ "MMO_Station_Sawmill_Masterwork" ] }
+    }
+  ]
+}

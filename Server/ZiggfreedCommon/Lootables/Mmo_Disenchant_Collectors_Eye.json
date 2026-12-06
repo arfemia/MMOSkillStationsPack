@@ -1,0 +1,65 @@
+{
+  "$Comment": "Collector's Eye, an Enchanting talent of the Seeker: a kit piece you have not found yet rolls a second time each cycle. Named by both Disenchanting extensions. One roll per cloth piece of the disenchanter's kit, each gated on the talent's own record (ziggfreedcommon:track_pick) and on the player never having been handed that piece at a table: ziggfreedcommon:counter reads the saved Station_Items tally (one line per item handed over at a station, counted by CommonLib's stat store off RPG Stations' output moment), and Max 0 holds while that line is empty. A server with the stat store switched off reads no tally, so the rolls stay shut. The chances are Disenchant_Kit's own, piece for piece (this is that table's second chance for a missing piece), so retune them together. The piece lands as a find where every table find lands; a piece paid out of a quest does not count as found here, as the Full Kit achievement does not count it.",
+  "Rolls": [
+    {
+      "$Comment": "Hood.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Collectors_Eye", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter", "Param": "Station_Items/RPG_Armor_Disenchanter_Head", "Max": 0 }
+      ],
+      "Chance": {
+        "Base": 1.5,
+        "Factors": [ { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Enchanting@Disenchanting_Table", "Weight": 0.02 } ],
+        "Clamp": { "Max": 4.0 }
+      },
+      "Grants": { "Items": [ { "Item": "RPG_Armor_Disenchanter_Head", "Count": 1 } ] },
+      "Cue": "Cue:Kit_Find"
+    },
+    {
+      "$Comment": "Robe.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Collectors_Eye", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter", "Param": "Station_Items/RPG_Armor_Disenchanter_Chest", "Max": 0 }
+      ],
+      "Chance": {
+        "Base": 0.75,
+        "Factors": [ { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Enchanting@Disenchanting_Table", "Weight": 0.0125 } ],
+        "Clamp": { "Max": 2.5 }
+      },
+      "Grants": { "Items": [ { "Item": "RPG_Armor_Disenchanter_Chest", "Count": 1 } ] },
+      "Cue": "Cue:Kit_Find"
+    },
+    {
+      "$Comment": "Gloves.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Collectors_Eye", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter", "Param": "Station_Items/RPG_Armor_Disenchanter_Hands", "Max": 0 }
+      ],
+      "Chance": {
+        "Base": 1.5,
+        "Factors": [ { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Enchanting@Disenchanting_Table", "Weight": 0.02 } ],
+        "Clamp": { "Max": 4.0 }
+      },
+      "Grants": { "Items": [ { "Item": "RPG_Armor_Disenchanter_Hands", "Count": 1 } ] },
+      "Cue": "Cue:Kit_Find"
+    },
+    {
+      "$Comment": "Leggings.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Collectors_Eye", "Min": 1 },
+        { "Factor": "ziggfreedcommon:counter", "Param": "Station_Items/RPG_Armor_Disenchanter_Legs", "Max": 0 }
+      ],
+      "Chance": {
+        "Base": 1.25,
+        "Factors": [ { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Enchanting@Disenchanting_Table", "Weight": 0.0175 } ],
+        "Clamp": { "Max": 3.5 }
+      },
+      "Grants": { "Items": [ { "Item": "RPG_Armor_Disenchanter_Legs", "Count": 1 } ] },
+      "Cue": "Cue:Kit_Find"
+    }
+  ]
+}

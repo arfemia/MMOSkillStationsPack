@@ -35,17 +35,19 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 66
+          "Track": "Enchanting",
+          "Price": "Achievement_Small",
+          "Level": 1
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "CRAFTING",
-          "Amount": 33
+          "Track": "Crafting",
+          "Price": "Achievement_Small",
+          "Level": 1
         }
       }
     ]

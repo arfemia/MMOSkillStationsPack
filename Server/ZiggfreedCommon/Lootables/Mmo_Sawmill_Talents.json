@@ -94,6 +94,32 @@
           }
         ]
       }
+    },
+    {
+      "$Comment": "Logs back: the refund stat (StationRefund: Spare Parts and its two higher rows, bound to working at any station) is the chance this cycle gives back what it used up, every log it sawed (RPG Stations' rpgstations:input_refund, Share 1), into the worker's bag. A gathered Lumberyard pile's cycles used their logs at the settle, with no worker, so a gather refunds none.",
+      "Trigger": "Cycle",
+      "Chance": {
+        "Factors": [
+          {
+            "Factor": "ziggfreedcommon:station_stat",
+            "Param": "StationRefund@Sawmill",
+            "Weight": 1.0
+          }
+        ],
+        "Clamp": {
+          "Max": 100
+        }
+      },
+      "Grants": {
+        "Rewards": [
+          {
+            "Kind": "rpgstations:input_refund",
+            "Params": {
+              "Share": "1"
+            }
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,6 @@
+{
+  "$Comment": "Trophy Odds' wait (Crafting, Joiner, file Patience): every Sawmill cycle the hatchet chase could roll adds to it (3 at the first rank, 5 at the second, the rows in Mmo_Sawmill_Tallies), SawmillTrophy's chance reads it (each 1500 a notch: one more of the chase's own base chance), and the hatchet's drop empties it. Kept on the player's record (Keep.Saved), so the wait runs across sessions and days; it goes the moment the talent does. Retune its size on the Counters screen (mods/ziggfreedcommon/counters.json).",
+  "Requires": {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Patience", "Min": 1}]},
+  "Size": {"Base": 1000000},
+  "Keep": {"Saved": true}
+}

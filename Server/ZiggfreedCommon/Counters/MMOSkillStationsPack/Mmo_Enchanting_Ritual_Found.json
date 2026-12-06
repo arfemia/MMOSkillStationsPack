@@ -1,0 +1,5 @@
+{
+  "$Comment": "Whether a Disenchanting Table ritual paid a find, for the talents that care (Searching Rite and Lucky Streak): every find table's paying roll adds to it, Mmo_Disenchant_Tallies reads it once the ritual's rolls are done and empties it for the next. It lasts only while its holder is in the world, and only for a holder of one of the two talents.",
+  "Requires": {"AnyOf": [{"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Searching_Rite", "Min": 1}]}, {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Lucky_Streak", "Min": 1}]}]},
+  "Size": {"Base": 1000}
+}

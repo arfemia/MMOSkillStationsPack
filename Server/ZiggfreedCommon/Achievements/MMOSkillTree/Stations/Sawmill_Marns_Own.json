@@ -33,10 +33,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "WOODCUTTING",
-          "Amount": 5000
+          "Track": "Woodcutting",
+          "Price": "Achievement_Huge",
+          "Level": 30
         }
       },
       {

@@ -27,12 +27,12 @@
   "Name": "Mmo_Enchanter_Threads",
   "Rolls": [
     {
-      "$Comment": "Always pays: Enchanting XP and a little Life essence, scaled by level and luck together.",
+      "$Comment": "Always pays: a little Life essence, scaled by level and luck together, and Enchanting XP on the pack's Mmo_Station_Short_Order row of the XP price table (minutes of play at the player's own level, so it grows with the level by itself; retune it on the XP Prices screen).",
       "Ladder": {
         "Factors": [
           {
             "Factor": "hytale:stat",
-            "Param": "MMO_Level_ENCHANTING",
+            "Param": "Level_Enchanting",
             "Weight": 1.0
           },
           {
@@ -46,7 +46,7 @@
             "Min": 0,
             "Grants": {
               "Rewards": [
-                { "Kind": "Mmo_Xp", "Params": { "Skill": "ENCHANTING", "Amount": 150 } }
+                { "Kind": "Track", "Params": { "Track": "Enchanting", "Price": "Mmo_Station_Short_Order" } }
               ],
               "Items": [
                 { "Item": "Ingredient_Life_Essence", "Count": 2, "CountMax": 4 }
@@ -57,7 +57,7 @@
             "Min": 40,
             "Grants": {
               "Rewards": [
-                { "Kind": "Mmo_Xp", "Params": { "Skill": "ENCHANTING", "Amount": 400 } }
+                { "Kind": "Track", "Params": { "Track": "Enchanting", "Price": "Mmo_Station_Short_Order" } }
               ],
               "Items": [
                 { "Item": "Ingredient_Life_Essence", "Count": 3, "CountMax": 6 }
@@ -68,7 +68,7 @@
             "Min": 90,
             "Grants": {
               "Rewards": [
-                { "Kind": "Mmo_Xp", "Params": { "Skill": "ENCHANTING", "Amount": 900 } }
+                { "Kind": "Track", "Params": { "Track": "Enchanting", "Price": "Mmo_Station_Short_Order" } }
               ],
               "Items": [
                 { "Item": "Ingredient_Life_Essence", "Count": 4, "CountMax": 8 }
@@ -79,7 +79,7 @@
             "Min": 160,
             "Grants": {
               "Rewards": [
-                { "Kind": "Mmo_Xp", "Params": { "Skill": "ENCHANTING", "Amount": 1800 } }
+                { "Kind": "Track", "Params": { "Track": "Enchanting", "Price": "Mmo_Station_Short_Order" } }
               ],
               "Items": [
                 { "Item": "Ingredient_Life_Essence", "Count": 6, "CountMax": 10 }

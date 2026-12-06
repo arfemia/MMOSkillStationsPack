@@ -1,5 +1,10 @@
 {
-  "$Comment": "The jar's own flat Voidheart roll (RPG Stations' Disenchant_Void carries it beside the Void essence), moved into a table of its own because this pack's same-id Disenchant_Void now holds only the Void essence, gated for Kit Rite; the Voidheart is not a Void find, so Kit Rite keeps it. Unchanged from the jar: gear of item level 45 and up, a flat 0.8 percent, one heart. Named by Extensions/DisenchantingProgression.json (and its greater child), and rolled again by Treasure Hunter from Mmo_Disenchant_Seekers. Its luck-weighted sibling is Mmo_Disenchant_Voidheart. A jar retune of the Voidheart roll means copying it here again.",
+  "$Comment": "The jar's own flat Voidheart roll (RPG Stations' Disenchant_Void carries it beside the Void essence), moved into a table of its own because this pack's same-id Disenchant_Void now holds only the Void essence, gated for Kit Rite; the Voidheart is not a Void find, so Kit Rite keeps it. Unchanged from the jar: gear of item level 45 and up, a flat 0.8 percent, one heart. Named by Extensions/DisenchantingProgression.json (and its greater child), and rolled again by Treasure Hunter from Mmo_Disenchant_Seekers. Its luck-weighted sibling is Mmo_Disenchant_Voidheart. A jar retune of the Voidheart roll means copying it here again. A find here also marks the ritual as one that found something (the Counter reward Mmo_Enchanting_Ritual_Found, for a holder of Searching Rite or Lucky Streak alone, which Mmo_Disenchant_Tallies reads once the ritual's rolls are done), and Patient Seeker (an Enchanting talent, a face of the Seeker's Trade) shuts this table for its holder on two rituals in three at a table (its round, the counter Mmo_Enchanting_Patient_Count, reading 0 or 1), so its finds roll only every third ritual; a quest Claim, which rolls away from a table, is never shut.",
+  "Requires": {
+    "Not": [
+      { "Factors": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Patient_Seeker", "Min": 1 }, { "Factor": "ziggfreedcommon:counter_stacks", "Param": "Mmo_Enchanting_Patient_Count", "Max": 1 }, { "Factor": "rpgstations:cycle_count", "Min": 1 } ] }
+    ]
+  },
   "Rolls": [
     {
       "Trigger": "Cycle",
@@ -10,7 +15,8 @@
         "Base": 0.8
       },
       "Grants": {
-        "Items": [ { "Item": "Ingredient_Voidheart", "Count": 1 } ]
+        "Items": [ { "Item": "Ingredient_Voidheart", "Count": 1 } ],
+        "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Enchanting_Ritual_Found", "Add": "1" } } ]
       },
       "Cue": "Cue:Voidheart"
     }

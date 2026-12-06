@@ -1,0 +1,5 @@
+{
+  "$Comment": "The hard woods' trunks that carry no plank-recipe wood family of their own, worked as Lightwood at every station: the Sawmill takes them and saws them into Lightwood planks (and its decorative and ornate cuts), one log in, one plank out, by the game's own Lightwood recipes. Azure, Crystal, Ice and Windwillow are the pale, light-coloured trunks. Fire and Petrified already name a family and need no row. Add a trunk here, or ship a file of your own, to make another log millable; ship the same file name to take these back.",
+  "Match": [ "Wood_Azure_Trunk", "Wood_Crystal_Trunk", "Wood_Ice_Trunk", "Wood_Windwillow_Trunk" ],
+  "CountsAs": [ "Wood_Lightwood_Trunk" ]
+}

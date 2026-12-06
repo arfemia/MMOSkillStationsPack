@@ -42,10 +42,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "WOODCUTTING",
-          "Amount": 8000
+          "Track": "Woodcutting",
+          "Price": "Board_Weekly"
         }
       }
     ]

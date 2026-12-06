@@ -6,6 +6,8 @@
     "Lootables": ["Mmo_Disenchant_Essence_Pay", "Mmo_Disenchant_Salvage_Extras", "Mmo_Disenchant_Void_Finds",
       "Mmo_Disenchant_Voidheart", "Mmo_Disenchant_Voidheart_Base", "Mmo_Disenchant_Talents",
       "Mmo_Disenchant_Greater_Essence", "Mmo_Disenchant_Rites", "Mmo_Disenchant_Seekers",
-      "Mmo_Disenchant_Greater_Void", "Mmo_Disenchant_Greater_Rites"]
+      "Mmo_Disenchant_Greater_Void", "Mmo_Disenchant_Greater_Rites",
+      "Mmo_Disenchant_Salvage_Returns", "Mmo_Disenchant_Heart_Rite", "Mmo_Disenchant_Collectors_Eye",
+      "Mmo_Disenchant_Tally_Pass"]
   }
 }

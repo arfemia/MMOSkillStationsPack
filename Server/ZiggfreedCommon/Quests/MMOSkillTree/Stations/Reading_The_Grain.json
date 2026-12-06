@@ -93,10 +93,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "CRAFTING",
-          "Amount": 750
+          "Track": "Crafting",
+          "Price": "Quest",
+          "Level": 5
         }
       }
     ]

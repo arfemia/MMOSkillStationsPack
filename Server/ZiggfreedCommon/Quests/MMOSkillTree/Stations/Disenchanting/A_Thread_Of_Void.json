@@ -54,7 +54,7 @@
       },
       {
         "Factor": "hytale:stat",
-        "Param": "MMO_Level_ENCHANTING",
+        "Param": "Level_Enchanting",
         "Min": 12
       }
     ]
@@ -82,10 +82,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 2500
+          "Track": "Enchanting",
+          "Price": "Quest",
+          "Level": 12
         }
       },
       {

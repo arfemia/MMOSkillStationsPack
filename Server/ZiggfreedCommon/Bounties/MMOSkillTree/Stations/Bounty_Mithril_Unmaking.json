@@ -44,10 +44,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ENCHANTING",
-          "Amount": 2500
+          "Track": "Enchanting",
+          "Price": "Board"
         }
       }
     ]

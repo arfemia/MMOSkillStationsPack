@@ -1,0 +1,25 @@
+{
+  "$Comment": "Smelt Back and Weapon Breaker, two Crafting talents of the Salvager (table techniques): what a piece pays beyond the usual, in Essence of Life, never the recipe's metal, since unmaking always loses materials here. Named by both Disenchanting extensions. Each roll is gated on its talent's own record (ziggfreedcommon:track_pick). Smelt Back pays 1 Essence of Life for a piece of item level 30 or higher, read off the piece on the table (hytale:item_level). Weapon Breaker pays 2 for a weapon piece, read as hytale:item_match over the native item tag Type=Weapon, so any mod's weapon counts. Both are the table's expected return rather than a find, so they land on the plain item row beside the cycle's own output, and they never touch the piece itself: the Convert phase unmakes it once. Smelt Back shares its choice with Recipe Return and Quick Unmaking, whose rituals replace the Payout beat that rolls this table, so only one can be held; Weapon Breaker sits in another choice and is an either-or with those two rituals (its later Node group, shared with them), so a build that holds it never meets a ritual that skips this table. The two share a file because they are one kind of payout and retune together.",
+  "Rolls": [
+    {
+      "$Comment": "Smelt Back: a piece of item level 30 or higher.",
+      "Trigger": "Cycle",
+      "Expected": true,
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Smelt_Back", "Min": 1 },
+        { "Factor": "hytale:item_level", "Min": 30 }
+      ],
+      "Grants": { "Items": [ { "Item": "Ingredient_Life_Essence", "Count": 1 } ] }
+    },
+    {
+      "$Comment": "Weapon Breaker: any weapon piece.",
+      "Trigger": "Cycle",
+      "Expected": true,
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Weapon_Breaker", "Min": 1 },
+        { "Factor": "hytale:item_match", "Param": "ItemTag:Type=Weapon", "Min": 1 }
+      ],
+      "Grants": { "Items": [ { "Item": "Ingredient_Life_Essence", "Count": 2 } ] }
+    }
+  ]
+}

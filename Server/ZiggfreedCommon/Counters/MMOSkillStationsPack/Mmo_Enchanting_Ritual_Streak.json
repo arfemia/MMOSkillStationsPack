@@ -1,0 +1,6 @@
+{
+  "$Comment": "Unbroken Rite's streak (Enchanting, Essentialist): one more for every ritual its holder finishes at a Disenchanting Table (Mmo_Disenchant_Tallies), lapsing whole two minutes after the last (Decay), so it counts a run of rituals at the table, and logging out ends it. From 5 on, the talent's StationEssence grant counts. Retune how long a pause it forgives on the Counters screen.",
+  "Requires": {"Factors": [{"Factor": "ziggfreedcommon:track_pick", "Param": "Enchanting/Mmo_Enchanting_Unbroken_Rite", "Min": 1}]},
+  "Size": {"Base": 1000},
+  "Decay": {"After": {"Base": 120}}
+}

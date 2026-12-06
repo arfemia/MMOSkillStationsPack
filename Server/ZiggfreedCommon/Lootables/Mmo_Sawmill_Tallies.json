@@ -1,0 +1,29 @@
+{
+  "$Comment": "The counts the Crafting tree keeps per player at the Sawmill. Trophy Odds (Crafting, Joiner, file Patience): every cycle the Sawmiller's Hatchet chase could roll (the chase's own gates, read off SawmillTrophy: cycle 5 onward, a Mithril-grade hatchet in hand) adds to the holder's wait, the CommonLib counter Mmo_Crafting_Trophy_Wait (3 at the first rank, 5 at the second, so a notch of 1500 takes 500 cycles, then 300), which SawmillTrophy's chance reads and the hatchet's drop empties. Named by Extensions/SawmillProgression.json, so a Lumberyard pile's gathered cycles count for its gatherer too. Each row is gated on the talent's own record, so nobody without it counts anything here.",
+  "Rolls": [
+    {
+      "$Comment": "Trophy Odds at rank 1: 3 a cycle, so 500 cycles make one notch.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Patience", "Min": 1, "Max": 1 },
+        { "Factor": "rpgstations:cycle_count", "Min": 5 },
+        { "Factor": "hytale:tool_quality", "Min": 4 },
+        { "Factor": "hytale:tool_item_level", "Min": 50 },
+        { "Factor": "hytale:tool_power", "Min": 0.5 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Crafting_Trophy_Wait", "Add": "3" } } ] }
+    },
+    {
+      "$Comment": "Trophy Odds at rank 2: 5 a cycle, so 300 cycles make one notch.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Patience", "Min": 2 },
+        { "Factor": "rpgstations:cycle_count", "Min": 5 },
+        { "Factor": "hytale:tool_quality", "Min": 4 },
+        { "Factor": "hytale:tool_item_level", "Min": 50 },
+        { "Factor": "hytale:tool_power", "Min": 0.5 }
+      ],
+      "Grants": { "Rewards": [ { "Kind": "Counter", "Params": { "Counter": "Mmo_Crafting_Trophy_Wait", "Add": "5" } } ] }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$Comment": "What a field breakdown pays beyond the Salvage bench's own return, rolled once for each piece broken down by the Salvager's Kit (the kit's Settings.Bonus names this table). It is the Field Salvage talent's second pick (Crafting's Field Salvage II): at rank 1 the salvage extras roll (Mmo_Disenchant_Salvage_Extras, the Disenchanting Table's own table, judged against the piece being broken down) and Crafting's main line gives a chance of one more Essence of Life, at rank 2 also the base Essence wage on half of all pieces (Disenchant_Essence, keeping its own gate). Each roll grants a Lootable reward naming the table with Trigger Cycle. Every chance is balance data; retune by shipping a same-id file from a pack loading after this one.",
+  "Rolls": [
+    {
+      "$Comment": "Field Salvage II rank 1 and up: the salvage extras roll.",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Field_Salvage_II", "Min": 1 } ],
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Mmo_Disenchant_Salvage_Extras", "Trigger": "Cycle" } } ] }
+    },
+    {
+      "$Comment": "Field Salvage II rank 1 and up, for a Crafting player: the table's own Crafting main-line roll (Mmo_Disenchant_Talents), read as the stat stands at a Disenchanting Table so it counts away from one: its station yield (a quarter of a point for every point spent on the Crafting tree, about 25 with the whole pool spent) is the percent chance of one more Essence of Life on a breakdown. The guardrail is the table's: Crafting's main line pays Essence of Life and never more of the piece's own material, so a field breakdown always gives back no more than the piece took.",
+      "Trigger": "Cycle",
+      "Expected": true,
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Field_Salvage_II", "Min": 1 } ],
+      "Chance": {
+        "Factors": [ { "Factor": "ziggfreedcommon:station_stat", "Param": "StationYield_Crafting@Disenchanting_Table", "Weight": 1.0 } ],
+        "Clamp": { "Max": 100 }
+      },
+      "Grants": { "Items": [ { "Item": "Ingredient_Life_Essence", "Count": 1 } ] }
+    },
+    {
+      "$Comment": "Field Salvage II rank 2: the base Essence wage on half of all pieces.",
+      "Trigger": "Cycle",
+      "Conditions": [ { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Field_Salvage_II", "Min": 2 } ],
+      "Chance": { "Base": 50.0 },
+      "Grants": { "Rewards": [ { "Kind": "Lootable", "Params": { "Lootable": "Disenchant_Essence", "Trigger": "Cycle" } } ] }
+    }
+  ]
+}

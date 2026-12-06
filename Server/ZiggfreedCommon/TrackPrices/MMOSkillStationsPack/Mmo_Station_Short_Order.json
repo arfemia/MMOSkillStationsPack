@@ -1,0 +1,4 @@
+{
+  "$Comment": "What a station order that comes round every few hours pays in XP (Marn's Trim Work, Orrin's Loose Threads): 5 minutes of play at the worker's own level, every luck floor of the order's wage table alike, so the XP grows with the level and luck grows the essence and the finds. The daily orders (Standing Order, Unmaking Rites) pay the library's Daily row. Retune it on the XP Prices screen of /zigadmin, or by this id in mods/ziggfreedcommon/track-prices.json.",
+  "Minutes": 5
+}

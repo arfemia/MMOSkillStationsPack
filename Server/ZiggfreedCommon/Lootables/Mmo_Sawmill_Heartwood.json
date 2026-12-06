@@ -1,0 +1,19 @@
+{
+  "$Comment": "Sap and Bark, the Heartwood talent (Crafting, the Joiner's Mill Technique choice): a rare wood's cycle also pays a bundle of its sap and bark. A trainer-quest face, named by Extensions/SawmillProgression.json beside Quarter Saw and Rip Cut, so it rides the Mill's one action as a per-player setting: the roll is gated on the talent's own record (ziggfreedcommon:track_pick) and on the piece being milled being in the Rare_Log block family (hytale:item_match with a BlockFamily: key, read off the oldest log in the pile the cycle works), so it pays nobody else and no common wood. The family is the MMO jar's Rare_Log (the hardest woods' trunks, branches and roots left out) and any mod opts its own trunks in by naming it in an item's ZigBlockFamily tag. The bundle is additive and lands where every station find lands (hotbar, backpack, then the ground at the bench), reported as station output: the logs themselves are drained by the Convert phase and this roll never touches them, so nothing is copied or eaten. The Mill loads logs that carry one of the plank recipes' wood families; Fire and Petrified name one, and the other seven rare trunks join through this pack's RpgStations/ResourceAliases files (Mmo_Rare_Logs_*), so all nine rare woods are millable and pay. A Lumberyard pile settled while away rolls each gathered cycle against the oldest log still standing in the pile, so it pays while that log is rare.",
+  "Rolls": [
+    {
+      "$Comment": "One bundle each cycle a rare log is sawn: a pinch of sap and a strip of bark.",
+      "Trigger": "Cycle",
+      "Conditions": [
+        { "Factor": "ziggfreedcommon:track_pick", "Param": "Crafting/Mmo_Crafting_Heartwood", "Min": 1 },
+        { "Factor": "hytale:item_match", "Param": "BlockFamily:Rare_Log", "Min": 1 }
+      ],
+      "Grants": {
+        "Items": [
+          { "Item": "Ingredient_Tree_Sap", "Count": 1 },
+          { "Item": "Ingredient_Tree_Bark", "Count": 1 }
+        ]
+      }
+    }
+  ]
+}

@@ -33,17 +33,19 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "WOODCUTTING",
-          "Amount": 66
+          "Track": "Woodcutting",
+          "Price": "Achievement_Small",
+          "Level": 1
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "CRAFTING",
-          "Amount": 33
+          "Track": "Crafting",
+          "Price": "Achievement_Small",
+          "Level": 1
         }
       }
     ]

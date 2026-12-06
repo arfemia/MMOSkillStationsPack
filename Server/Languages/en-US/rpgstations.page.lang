@@ -1,0 +1,5 @@
+# The station page words the Disenchanting extension adds (rpgstations.page.*).
+
+essence.title = Essence this ritual can pay
+essence.next = Luck for the next step up: {0, number}. Yours: {1, number}.
+finds.title = Your last finds at the table

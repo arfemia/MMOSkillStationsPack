@@ -1,0 +1,20 @@
+{
+  "$Comment": "The Rune Etcher flair: the cosmetic the Enchanting talent Rune Etcher holds while a player keeps the talent (the held unlock Server/ZiggfreedCommon/HeldUnlocks/MMOSkillTree/Mmo_Enchanting_Rune_Etcher.json) and loses if they give it up. Stations names the two table ids this flair dresses, lower-cased. Moments names the Unmake beat of both rituals (Step:Disenchant:Unmake for the lesser table, Step:Disenchant_Greater:Unmake for the greater), each a PER-LEAF overlay on the base presentation: a Particles list REPLACES the base list, so both entries name RPG_Disenchant_Flash first, the bounded shatter the ritual's own Unmake beat plays, then layer glowing rune sparks on top. DurationSeconds bounds the glow. The flair id is this file's name lower-cased (rune_etcher), and its display name reads from flair.rune_etcher.name in a language file.",
+  "Stations": ["disenchanting_table", "disenchanting_table_greater"],
+  "Moments": {
+    "Step:Disenchant:Unmake": {
+      "Particles": [
+        { "SystemId": "RPG_Disenchant_Flash" },
+        { "SystemId": "Block_Gem_Sparks", "DurationSeconds": 1.5 },
+        { "SystemId": "Block_Top_Glow", "DurationSeconds": 1.5 }
+      ]
+    },
+    "Step:Disenchant_Greater:Unmake": {
+      "Particles": [
+        { "SystemId": "RPG_Disenchant_Flash" },
+        { "SystemId": "Block_Gem_Sparks", "DurationSeconds": 1.5 },
+        { "SystemId": "Block_Top_Glow", "DurationSeconds": 1.5 }
+      ]
+    }
+  }
+}

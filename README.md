@@ -54,10 +54,12 @@ The MMO progression layered on top comes in these parts:
 
 At the Disenchanting Tables (1.1.0):
 
-- **Enchanting XP for unmaking gear**: 30 Enchanting and 15 Crafting XP per piece, scaled by the
-  piece (item level, quality, wear and stamped enhancement) from 1x for crude gear to 2x for
-  mithril and 2.5x for enhanced mithril. The first Enchanting XP source that needs no enchanting
-  mod.
+- **Enchanting XP for unmaking gear**: 150 Enchanting and 75 Crafting XP per piece, scaled by the
+  piece (item level, quality, wear and stamped enhancement) from 1x for crude gear through 2.3x
+  copper, 4.5x iron, 7x thorium and cobalt, 10x adamantite and 14x mithril to 18x for enhanced
+  mithril. Each step pays from the Enchanting level its gear belongs to (10, 25, 40, 55, 70 and 85):
+  below it the piece pays the step under it, so fine gear in a new enchanter's hands pays like crude
+  gear. The first Enchanting XP source that needs no enchanting mod.
 - **A trained enchanter works faster**: the ritual runs 34 seconds untrained here, and every
   point you spend in the Enchanting tree shortens it a little, on top of the table's own
   Disenchanting Proficiency, down to a 15-second floor (about 21 seconds with the whole tree spent,
@@ -199,7 +201,14 @@ Everything the store page says an owner can retune is plain content in the zip, 
   tables, beside the other lootables; the tables' base
   Essence of Life wage: `Disenchant_Essence.json` beside them
 - Trophy chase odds: `Server/ZiggfreedCommon/Lootables/SawmillTrophy.json`
-- XP per cycle: `Server/RpgStations/Extensions/SawmillProgression.json`
+- XP per cycle: `Server/RpgStations/Extensions/SawmillProgression.json` (30 Woodcutting and 15
+  Crafting a cycle with a starter hatchet, x1.5 to x5 for a better one from the Woodcutting level its
+  tier belongs to: Copper 10, Iron 25, Thorium to Adamantite 40, Mithril and Onyxium 65, the
+  Sawmiller's Hatchet 80)
+- What the quests, achievements, contracts and orders pay in XP: minutes of play, priced at a level
+  by a row of the XP price table (the XP Prices screen of `/zigadmin`); the station orders that come
+  round every few hours (Trim Work, Loose Threads) share this pack's own row,
+  `Server/ZiggfreedCommon/TrackPrices/MMOSkillStationsPack/Mmo_Station_Short_Order.json`
 - Marn's quests and what they pay: `Server/ZiggfreedCommon/Quests/MMOSkillTree/Stations/`.
   Standing Order's whole payout is one table, `Server/ZiggfreedCommon/Lootables/Mmo_Sawmill_Order.json`;
   Trim Work's is four, one concern each, alongside it: `Mmo_Sawmill_Trim_Pay.json`,
@@ -233,7 +242,7 @@ Everything the store page says an owner can retune is plain content in the zip, 
 .\build.ps1 -Install:$false  # build only, no copy
 ```
 
-Produces `MMOSkillStationsPack-1.1.3.zip` (forward-slash entries plus explicit directory entries, which
+Produces `MMOSkillStationsPack-1.2.0.zip` (forward-slash entries plus explicit directory entries, which
 the bundled `.lang` files need). The script is cross-platform (`pwsh ./build.ps1` works on
 macOS/Linux). To have it also copy the zip into your Hytale `Mods/` folder, set `HYTALE_MODS_DIR`
 once to that folder (or pass `-ModsDir <path>`); without it the script just builds the zip. Start a
@@ -284,6 +293,7 @@ Stations' `rpgstations.station.<id>.name`/`.desc` convention keys directly, as t
 
 ## Requires
 
-A Hytale Update 7 server, RPG Stations 1.1.1 or newer, ZiggfreedCommon 2.4.0 or newer (the gear-set
-store, and the `Requires` condition Marn's conversation gates its lines on), and MMO Skill Tree
-1.7.1 or newer (for the skill-XP + luck bridge and the `STATION_INPUT` quests).
+A Hytale Update 7 server, RPG Stations 1.2.0 or newer (the Sawmill's and the tables' XP steps, each
+gated by a skill level), ZiggfreedCommon 3.0.0 or newer (the XP price rows the quests, orders and
+achievements pay on, and the hall reading the trainers stand by), and MMO Skill Tree 2.0.0 or newer
+(the skill-XP and luck bridge, and the Crafting and Enchanting talents the stations read).
