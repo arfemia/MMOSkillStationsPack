@@ -293,7 +293,7 @@ Stations' `rpgstations.station.<id>.name`/`.desc` convention keys directly, as t
 
 ## Requires
 
-A Hytale Update 7 server, RPG Stations 1.2.0 or newer (the Sawmill's and the tables' XP steps, each
+A Hytale Update 8 (0.8.x) server (the pack won't load on Update 7), RPG Stations 1.2.0 or newer (the Sawmill's and the tables' XP steps, each
 gated by a skill level), ZiggfreedCommon 3.0.0 or newer (the XP price rows the quests, orders and
 achievements pay on, and the hall reading the trainers stand by), and MMO Skill Tree 2.0.0 or newer
 (the skill-XP and luck bridge, and the Crafting and Enchanting talents the stations read).
