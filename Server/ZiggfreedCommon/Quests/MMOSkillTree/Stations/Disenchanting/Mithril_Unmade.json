@@ -1,14 +1,14 @@
 {
   "$Comment": [
-    "The Mithril rung: one piece of the finest vanilla gear, taken apart. A mithril piece is forged",
-    "with Void essence, and the table gives a little of that back as a find, which is the first",
-    "time most players see void come OUT of a thing rather than go in.",
+    "The adamantite rung: one piece of adamantite gear, taken apart. It is the best metal a player can",
+    "forge, and the table gives back far less than went into it. The file",
+    "name and the ids still say mithril, since saved progress is filed under them.",
     "",
-    "unmake_mithril is STATION_INPUT on '_Mithril' with CONTAINS, which catches every mithril piece",
-    "whatever its class: armor ids carry the metal in the middle (Armor_Mithril_Chest) and weapons",
-    "and tools at the end (Weapon_Sword_Mithril, Tool_Hatchet_Mithril), so a prefix would miss",
-    "half of them. The bar and the ore also contain the word, but neither is gear and the table",
-    "refuses both, so they can never fill the count. Qualified to 'Disenchanting_Table' on PREFIX",
+    "unmake_mithril is STATION_INPUT on '_Adamantite' with CONTAINS, which catches every adamantite",
+    "piece whatever its class: armor ids carry the metal in the middle (Armor_Adamantite_Chest) and",
+    "weapons and tools at the end (Weapon_Sword_Adamantite, Tool_Hatchet_Adamantite), so a prefix",
+    "would miss half of them. The bar and the ore also contain the word, but neither is gear and the",
+    "table refuses both, so they can never fill the count. Qualified to 'Disenchanting_Table' on PREFIX",
     "so both tiers count. The step carries its own TextKey because the kind's default line would",
     "print the bare match string.",
     "",
@@ -23,7 +23,7 @@
     "FlavorKey": "quest.mithril_unmade.flavor"
   },
   "Listing": {
-    "Icon": "Ingredient_Bar_Mithril",
+    "Icon": "Ingredient_Bar_Adamantite",
     "Category": "main",
     "MainLine": true,
     "SortOrder": 36,
@@ -69,7 +69,7 @@
   "Objectives": {
     "unmake_mithril": {
       "Kind": "STATION_INPUT",
-      "Target": "_Mithril",
+      "Target": "_Adamantite",
       "MatchMode": "CONTAINS",
       "Qualifier": "Disenchanting_Table",
       "QualifierMatchMode": "PREFIX",
