@@ -1,5 +1,5 @@
 {
-  "$Comment": "Mithril gear taken apart at a Disenchanting Table: '_Mithril' on CONTAINS catches every mithril piece whatever its class, since armor ids carry the metal in the middle and weapons and tools at the end. The bar and the ore also contain the word, but neither is gear and the tables refuse both, so they can never count. Qualified to 'Disenchanting_Table' on PREFIX, so both tables count and the Sawmill never does. The FlavorKey's {0} is filled from TextArgs.Flavor's @amount, so retuning is editing the Amount and nothing in a language file.",
+  "$Comment": "Adamantite gear taken apart at a Disenchanting Table (the file name and ids say mithril, since saved progress is filed under them): '_Adamantite' on CONTAINS catches every adamantite piece whatever its class, since armor ids carry the metal in the middle and weapons and tools at the end. The bar and the ore also contain the word, but neither is gear and the tables refuse both, so they can never count. Qualified to 'Disenchanting_Table' on PREFIX, so both tables count and the Sawmill never does. The FlavorKey's {0} is filled from TextArgs.Flavor's @amount, so retuning is editing the Amount and nothing in a language file.",
   "Name": "Disenchanting_Mithril",
   "Text": {
     "TitleKey": "achievement.disenchanting_mithril.title",
@@ -30,7 +30,7 @@
   "Criteria": {
     "unmake-mithril": {
       "Kind": "STATION_INPUT",
-      "Target": "_Mithril",
+      "Target": "_Adamantite",
       "MatchMode": "CONTAINS",
       "Qualifier": "Disenchanting_Table",
       "QualifierMatchMode": "PREFIX",
