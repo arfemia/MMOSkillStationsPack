@@ -1,0 +1,11 @@
+{
+  "$Comment": "A Mastery Feat for work done at an RPG Stations station: STATION_INPUT (the default) counts what the station takes in, STATION_OUTPUT what it gives. A row names the item in Target and the station's id in Qualifier, compared as a PREFIX so a greater table counts as its lesser one. It shows only while the MMO's stations are switched on. In no set, so the generator never walks it; the MMO's Mmo_Mastery_Feat_Base.json says what every value means.",
+  "Parent": "Mmo_Mastery_Feat_Base",
+  "Values": {
+    "Kind": "STATION_INPUT",
+    "QualifierKey": "Qualifier",
+    "QualifierMatch": "PREFIX",
+    "FeatureKey": "AnyOf",
+    "Feature": "stations"
+  }
+}
