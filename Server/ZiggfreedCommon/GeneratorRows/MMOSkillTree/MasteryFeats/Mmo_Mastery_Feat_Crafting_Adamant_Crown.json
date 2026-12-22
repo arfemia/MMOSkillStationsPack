@@ -1,0 +1,15 @@
+{
+  "$Comment": "Adamant Crown, a Mastery Feat of the Crafting skill: an item made at a bench, one row of the Mmo_Mastery_Feats set. The MMO's Mmo_Mastery_Feat_Base.json says what every value means. Switch it off or change what it pays by this file's id on the Mastery Feats screen (/zigadmin).",
+  "Parent": "Mmo_Mastery_Feat_Make",
+  "Set": "Mmo_Mastery_Feats",
+  "Order": 1703,
+  "Values": {
+    "Skill": "Crafting",
+    "SkillKey": "crafting",
+    "Feat": "adamant_crown",
+    "Target": "Armor_Adamantite_Head",
+    "FeatureKey": "AnyOf",
+    "Feature": "stations",
+    "Order": 1703
+  }
+}

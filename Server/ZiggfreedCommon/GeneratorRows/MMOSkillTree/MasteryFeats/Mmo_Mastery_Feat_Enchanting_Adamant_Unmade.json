@@ -1,0 +1,16 @@
+{
+  "$Comment": "Adamant Unmade, a Mastery Feat of the Enchanting skill: work done at a station, one row of the Mmo_Mastery_Feats set. The MMO's Mmo_Mastery_Feat_Base.json says what every value means. Switch it off or change what it pays by this file's id on the Mastery Feats screen (/zigadmin).",
+  "Parent": "Mmo_Mastery_Feat_Station",
+  "Set": "Mmo_Mastery_Feats",
+  "Order": 1802,
+  "Values": {
+    "Skill": "Enchanting",
+    "SkillKey": "enchanting",
+    "Feat": "adamant_unmade",
+    "Target": "_Adamantite",
+    "Match": "CONTAINS",
+    "Qualifier": "Disenchanting_Table",
+    "Icon": "Weapon_Sword_Adamantite",
+    "Order": 1802
+  }
+}

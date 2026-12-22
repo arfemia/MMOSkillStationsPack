@@ -1,0 +1,16 @@
+{
+  "$Comment": "Deep Grain, a Mastery Feat of the Crafting skill: work done at a station, one row of the Mmo_Mastery_Feats set. The MMO's Mmo_Mastery_Feat_Base.json says what every value means. Switch it off or change what it pays by this file's id on the Mastery Feats screen (/zigadmin).",
+  "Parent": "Mmo_Mastery_Feat_Station",
+  "Set": "Mmo_Mastery_Feats",
+  "Order": 1702,
+  "Values": {
+    "Skill": "Crafting",
+    "SkillKey": "crafting",
+    "Feat": "deep_grain",
+    "Kind": "STATION_OUTPUT",
+    "Target": "Ingredient_Life_Essence_Concentrated",
+    "Qualifier": "Sawmill",
+    "Icon": "Ingredient_Life_Essence_Concentrated",
+    "Order": 1702
+  }
+}
