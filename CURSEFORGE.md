@@ -6,6 +6,8 @@ This pack ties the Sawmill and the Disenchanting Tables from [RPG Stations](http
 
 You need a Hytale Update 8 (0.8.x) server with RPG Stations 1.2.0 or newer, MMO Skill Tree 2.0.0 or newer and Ziggfreed's CommonLib 3.0.0 or newer. It won't load on Update 7. An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
 
+Put the pack's zip in your server's `Mods/` folder with the mods above. For a singleplayer world you already have, open its Mods tab and switch each of them on: Hytale leaves a newly added mod off there, though a dedicated server switches it on by itself.
+
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5NFdZsUxHZ) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/ziggfreed) [![Documentation](https://img.shields.io/badge/Docs-Read%20More-0ea5e9?style=for-the-badge)](https://mmo-skill-tree-docs.ziggfreed.com)
 
 ---
