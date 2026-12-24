@@ -297,3 +297,6 @@ A Hytale Update 8 (0.8.x) server (the pack won't load on Update 7), RPG Stations
 gated by a skill level), ZiggfreedCommon 3.0.0 or newer (the XP price rows the quests, orders and
 achievements pay on, and the hall reading the trainers stand by), and MMO Skill Tree 2.0.0 or newer
 (the skill-XP and luck bridge, and the Crafting and Enchanting talents the stations read).
+
+Installing into a singleplayer world that already exists also means ticking the new files in that world's
+Mods tab, because Hytale leaves a newly added mod off there. A dedicated server needs no such step.
